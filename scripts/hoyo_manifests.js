@@ -675,7 +675,7 @@ async function formatPackages(pkgs, biz) {
 
             if (biz === "nap_global" || biz === "bh3_global") {
                 let exclude = ["game", "en-us", "zh-cn", "ko-kr", "ja-jp", "mini-en-us", "mini-zh-cn", "mini-ko-kr", "mini-ja-jp"];
-                let rest = d.manifests.filter(e => !exclude.includes(e.matching_field));
+                let rest = d.manifests.filter(e => !exclude.includes(e.matching_field) && !splitVoice(e));
                 rest.forEach(e => {
                     fg.push({
                         file_url: `${e.manifest_download.url_prefix}/${e.manifest.id}`,
@@ -706,7 +706,7 @@ async function formatPackages(pkgs, biz) {
             packages.main.diff_tags.forEach(v => {
                 if (biz === "nap_global") {
                     let exclude = ["game", "en-us", "zh-cn", "ko-kr", "ja-jp", "mini-en-us", "mini-zh-cn", "mini-ko-kr", "mini-ja-jp"];
-                    let rest = d1.manifests.filter(e => !exclude.includes(e.matching_field));
+                    let rest = d1.manifests.filter(e => !exclude.includes(e.matching_field) && !splitVoice(e));
                     rest.forEach(e => {
                         if (e.stats.hasOwnProperty(`${v}`)) {
                             dg.push({
@@ -778,6 +778,19 @@ async function formatPackages(pkgs, biz) {
                         original_version: v,
                         language: jpDiff.matching_field
                     });
+
+                    d1.manifests.filter(e => splitVoice(e) && e.stats.hasOwnProperty(`${v}`)).forEach(e => {
+                        da.push({
+                            file_url: `${e.manifest_download.url_prefix}/${e.manifest.id}`,
+                            compressed_size: `${e.stats[v].compressed_size}`,
+                            decompressed_size: `${e.stats[v].uncompressed_size}`,
+                            file_hash: `${e.manifest.checksum}`,
+                            file_path: `${e.diff_download.url_prefix}`,
+                            diff_type: "ldiff",
+                            original_version: v,
+                            language: e.matching_field.slice(0, 5)
+                        });
+                    });
                 }
             });
 
@@ -821,6 +834,18 @@ async function formatPackages(pkgs, biz) {
                     language: jp.matching_field,
                     region_code: `${packages.region}`
                 });
+
+                d.manifests.filter(e => splitVoice(e)).forEach(e => {
+                    fa.push({
+                        file_url: `${e.manifest_download.url_prefix}/${e.manifest.id}`,
+                        compressed_size: `${e.stats.compressed_size}`,
+                        decompressed_size: `${e.stats.uncompressed_size}`,
+                        file_hash: e.manifest.checksum,
+                        file_path: `${e.chunk_download.url_prefix}`,
+                        language: e.matching_field.slice(0, 5),
+                        region_code: `${packages.region}`
+                    });
+                });
             }
             data.push({full_game: fg, full_audio: fa, diff_game: dg, diff_audio: da,
                 game_diff: (biz !== "bh3_global") ? gameDiff.diff_download.url_prefix : "",
@@ -833,6 +858,10 @@ async function formatPackages(pkgs, biz) {
         }
     }
     return data;
+}
+
+function splitVoice(e) {
+    return /^[a-z]{2}-[a-z]{2}-\d+$/.test(e.matching_field);
 }
 
 async function formatPreload(pkgs, name, biz) {
@@ -864,7 +893,7 @@ async function formatPreload(pkgs, name, biz) {
 
             if (biz === "nap_global" || biz === "bh3_global") {
                 let exclude = ["game", "en-us", "zh-cn", "ko-kr", "ja-jp", "mini-en-us", "mini-zh-cn", "mini-ko-kr", "mini-ja-jp"];
-                let rest = d.manifests.filter(e => !exclude.includes(e.matching_field));
+                let rest = d.manifests.filter(e => !exclude.includes(e.matching_field) && !splitVoice(e));
                 rest.forEach(e => {
                     pfg.push({
                         file_url: `${e.manifest_download.url_prefix}/${e.manifest.id}`,
@@ -895,7 +924,7 @@ async function formatPreload(pkgs, name, biz) {
             pkgs.preload.diff_tags.forEach(v => {
                 if (biz === "nap_global") {
                     let exclude = ["game", "en-us", "zh-cn", "ko-kr", "ja-jp", "mini-en-us", "mini-zh-cn", "mini-ko-kr", "mini-ja-jp"];
-                    let rest = d1.manifests.filter(e => !exclude.includes(e.matching_field));
+                    let rest = d1.manifests.filter(e => !exclude.includes(e.matching_field) && !splitVoice(e));
                     rest.forEach(e => {
                         if (e.stats.hasOwnProperty(`${v}`)) {
                             pdg.push({
@@ -967,6 +996,19 @@ async function formatPreload(pkgs, name, biz) {
                         original_version: v,
                         language: jpDiff.matching_field
                     });
+
+                    d1.manifests.filter(e => splitVoice(e) && e.stats.hasOwnProperty(`${v}`)).forEach(e => {
+                        pda.push({
+                            file_url: `${e.manifest_download.url_prefix}/${e.manifest.id}`,
+                            compressed_size: `${e.stats[v].compressed_size}`,
+                            decompressed_size: `${e.stats[v].uncompressed_size}`,
+                            file_hash: `${e.manifest.checksum}`,
+                            file_path: `${e.diff_download.url_prefix}`,
+                            diff_type: "ldiff",
+                            original_version: v,
+                            language: e.matching_field.slice(0, 5)
+                        });
+                    });
                 }
 
             });
@@ -1010,6 +1052,18 @@ async function formatPreload(pkgs, name, biz) {
                     file_path: `${jp.chunk_download.url_prefix}`,
                     language: jp.matching_field,
                     region_code: `${pkgs.region}`
+                });
+
+                d.manifests.filter(e => splitVoice(e)).forEach(e => {
+                    pfa.push({
+                        file_url: `${e.manifest_download.url_prefix}/${e.manifest.id}`,
+                        compressed_size: `${e.stats.compressed_size}`,
+                        decompressed_size: `${e.stats.uncompressed_size}`,
+                        file_hash: e.manifest.checksum,
+                        file_path: `${e.chunk_download.url_prefix}`,
+                        language: e.matching_field.slice(0, 5),
+                        region_code: `${pkgs.region}`
+                    });
                 });
             }
 
