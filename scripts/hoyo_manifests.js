@@ -79,8 +79,8 @@ async function queryHoyoPlayApis() {
         if (i.game.biz === "bh3_global" && i.game.id !== "5TIVvvcwtM") return;
         bgs.push({
             game_biz: i.game.biz,
-            background: i.backgrounds[0].background.url,
-            background_video: (i.backgrounds[0].type === "BACKGROUND_TYPE_VIDEO") ? i.backgrounds[0].video.url : "",
+            background: (i.backgrounds.length === 0) ? "" : i.backgrounds[0].background.url,
+            background_video: (i.backgrounds.length === 0) ? "" : (i.backgrounds[0].type === "BACKGROUND_TYPE_VIDEO") ? i.backgrounds[0].video.url : "",
             icon: gii.filter(e => e.biz === i.game.biz)[0].display.icon.url,
         });
     });
