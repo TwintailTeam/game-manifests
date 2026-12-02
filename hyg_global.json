@@ -1,0 +1,152 @@
+{
+  "version": 1,
+  "display_name": "PetitPlanet (Global)",
+  "biz": "hyg_global",
+  "latest_version": "1.0.0",
+  "game_versions": [
+    {
+      "metadata": {
+        "versioned_name": "PetitPlanet 1.0.0 (Global)",
+        "version": "1.0.0",
+        "download_mode": "DOWNLOAD_MODE_CHUNK",
+        "game_hash": "",
+        "index_file": "",
+        "res_list_url": "https://autopatchos.hygxbgd.com/download/update/chunks/cxia95vzxa0w/20261119/1.0.0/hnYXZSYgvVN7",
+        "diff_list_url": {
+          "game": "",
+          "en_us": "",
+          "zh_cn": "",
+          "ja_jp": "",
+          "ko_kr": ""
+        }
+      },
+      "assets": {
+        "game_icon": "https://launcher-webstatic.hoyoverse.com/launcher-public/2026/08/22/6d891c8beb3aee573fbad783f503dfb7_2267861792204611513.png",
+        "game_background": "https://launcher-webstatic.hoyoverse.com/launcher-public/2026/11/27/6f3591861f6d6201b924ea49fc92bc53_7925498456541201656.webp",
+        "game_live_background": "https://launcher-webstatic.hoyoverse.com/launcher-public/2026/11/27/693b28caf5f4101d3291d232d1129b4a_2207443099186246552.webm"
+      },
+      "game": {
+        "full": [
+          {
+            "file_url": "https://autopatchos.hygxbgd.com/download/update/manifests/cxia95vzxa0w/20261119/1.0.0/hnYXZSYgvVN7/manifest_a4eaf7d81d516d0e_085432196ec8920039856fd51d9961fe",
+            "compressed_size": "12934416120",
+            "decompressed_size": "14177864737",
+            "file_hash": "085432196ec8920039856fd51d9961fe",
+            "file_path": "https://autopatchos.hygxbgd.com/download/update/chunks/cxia95vzxa0w/20261119/1.0.0/hnYXZSYgvVN7",
+            "region_code": ""
+          }
+        ],
+        "diff": []
+      },
+      "audio": {
+        "full": [
+          {
+            "file_url": "https://autopatchos.hygxbgd.com/download/update/manifests/cxia95vzxa0w/20261119/1.0.0/hnYXZSYgvVN7/manifest_fc2e1ea0d5394933_6971f0c288bd792f69144780c0d9fbd3",
+            "compressed_size": "950328390",
+            "decompressed_size": "954683227",
+            "file_hash": "6971f0c288bd792f69144780c0d9fbd3",
+            "file_path": "https://autopatchos.hygxbgd.com/download/update/chunks/cxia95vzxa0w/20261119/1.0.0/hnYXZSYgvVN7",
+            "language": "en-us",
+            "region_code": ""
+          },
+          {
+            "file_url": "https://autopatchos.hygxbgd.com/download/update/manifests/cxia95vzxa0w/20261119/1.0.0/hnYXZSYgvVN7/manifest_368cdead86526c42_726c3bd3c442530dcd8bed8797d90d25",
+            "compressed_size": "852215561",
+            "decompressed_size": "853744361",
+            "file_hash": "726c3bd3c442530dcd8bed8797d90d25",
+            "file_path": "https://autopatchos.hygxbgd.com/download/update/chunks/cxia95vzxa0w/20261119/1.0.0/hnYXZSYgvVN7",
+            "language": "zh-cn",
+            "region_code": ""
+          },
+          {
+            "file_url": "https://autopatchos.hygxbgd.com/download/update/manifests/cxia95vzxa0w/20261119/1.0.0/hnYXZSYgvVN7/manifest_87a7b7908633d0e8_05e5d27f5066f3bb6dccfa6071d8139d",
+            "compressed_size": "1102818147",
+            "decompressed_size": "1106309118",
+            "file_hash": "05e5d27f5066f3bb6dccfa6071d8139d",
+            "file_path": "https://autopatchos.hygxbgd.com/download/update/chunks/cxia95vzxa0w/20261119/1.0.0/hnYXZSYgvVN7",
+            "language": "ko-kr",
+            "region_code": ""
+          },
+          {
+            "file_url": "https://autopatchos.hygxbgd.com/download/update/manifests/cxia95vzxa0w/20261119/1.0.0/hnYXZSYgvVN7/manifest_3a61594d46f20d7f_ab12e15e6ae11c8276d23e393137df68",
+            "compressed_size": "1266556786",
+            "decompressed_size": "1276333254",
+            "file_hash": "ab12e15e6ae11c8276d23e393137df68",
+            "file_path": "https://autopatchos.hygxbgd.com/download/update/chunks/cxia95vzxa0w/20261119/1.0.0/hnYXZSYgvVN7",
+            "language": "ja-jp",
+            "region_code": ""
+          }
+        ],
+        "diff": []
+      }
+    }
+  ],
+  "paths": {
+    "audio_pkg_res_dir": "PetitPlanet_Data/Persistent/AudioAssets/Windows",
+    "exe_filename": "PetitPlanet.exe",
+    "installation_dir": "Petit Planet Game",
+    "screenshot_dir": "PhotoAlbum",
+    "screenshot_dir_relative_to": "game_dir"
+  },
+  "assets": {
+    "game_icon": "https://launcher-webstatic.hoyoverse.com/launcher-public/2026/08/22/6d891c8beb3aee573fbad783f503dfb7_2267861792204611513.png",
+    "game_background": "https://launcher-webstatic.hoyoverse.com/launcher-public/2026/11/27/6f3591861f6d6201b924ea49fc92bc53_7925498456541201656.webp",
+    "game_live_background": "https://launcher-webstatic.hoyoverse.com/launcher-public/2026/11/27/693b28caf5f4101d3291d232d1129b4a_2207443099186246552.webm"
+  },
+  "telemetry_hosts": [
+    "log-upload-os.hoyoverse.com",
+    "sg-public-data-api.hoyoverse.com",
+    "minor-api-os.hoyoverse.com"
+  ],
+  "extra": {
+    "fps_unlock_options": [
+      "72",
+      "90",
+      "120"
+    ],
+    "graphics_api_options": {
+      "default": "",
+      "options": [
+        {
+          "value": "",
+          "name": ""
+        }
+      ]
+    },
+    "switches": {
+      "fps_unlocker": false,
+      "jadeite": false,
+      "xxmi": false,
+      "graphics_api": false
+    },
+    "compat_overrides": {
+      "install_to_prefix": false,
+      "disable_protonfixes": true,
+      "protonfixes_id": "",
+      "protonfixes_store": "",
+      "stub_wintrust": false,
+      "block_first_req": false,
+      "proton_compat_config": [
+        "noxalia"
+      ],
+      "override_runner": {
+        "linux": {
+          "enabled": false,
+          "runner_version": ""
+        },
+        "macos": {
+          "enabled": false,
+          "runner_version": ""
+        }
+      },
+      "min_runner_versions": [],
+      "winetricks_verbs": []
+    },
+    "steam_import_config": {
+      "enabled": false,
+      "steam_appid_txt": "",
+      "steam_api_dll": ""
+    },
+    "preload": {}
+  }
+}

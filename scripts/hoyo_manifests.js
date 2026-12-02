@@ -609,7 +609,7 @@ async function generateManifest(gameBiz) {
                     switches: {
                         fps_unlocker: false,
                         jadeite: false,
-                        xxmi: true,
+                        xxmi: false,
                         graphics_api: false
                     },
                     compat_overrides: {
@@ -848,11 +848,11 @@ async function formatPackages(pkgs, biz) {
                 });
             }
             data.push({full_game: fg, full_audio: fa, diff_game: dg, diff_audio: da,
-                game_diff: (biz !== "bh3_global") ? gameDiff.diff_download.url_prefix : "",
-                en_diff: (biz !== "bh3_global") ? enDiff.diff_download.url_prefix : "",
-                cn_diff: (biz !== "bh3_global") ? cnDiff.diff_download.url_prefix : "",
-                jp_diff: (biz !== "bh3_global") ? jpDiff.diff_download.url_prefix : "",
-                kr_diff: (biz !== "bh3_global") ? krDiff.diff_download.url_prefix : "",
+                game_diff: (biz !== "bh3_global" && biz !== "hyg_global") ? gameDiff.diff_download.url_prefix : "",
+                en_diff: (biz !== "bh3_global" && biz !== "hyg_global") ? enDiff.diff_download.url_prefix : "",
+                cn_diff: (biz !== "bh3_global" && biz !== "hyg_global") ? cnDiff.diff_download.url_prefix : "",
+                jp_diff: (biz !== "bh3_global" && biz !== "hyg_global") ? jpDiff.diff_download.url_prefix : "",
+                kr_diff: (biz !== "bh3_global" && biz !== "hyg_global") ? krDiff.diff_download.url_prefix : "",
                 chunk_base: game.chunk_download.url_prefix
             });
         }
@@ -1075,11 +1075,11 @@ async function formatPreload(pkgs, name, biz) {
                 index_file: "",
                 res_list_url: `${game.chunk_download.url_prefix}`,
                 diff_list_url: {
-                    game: (biz !== "bh3_global") ? `${gameDiff.diff_download.url_prefix}` : "",
-                    en_us: (biz !== "bh3_global") ? `${enDiff.diff_download.url_prefix}` : "",
-                    zh_cn: (biz !== "bh3_global") ? `${cnDiff.diff_download.url_prefix}` : "",
-                    ja_jp: (biz !== "bh3_global") ? `${jpDiff.diff_download.url_prefix}` : "",
-                    ko_kr: (biz !== "bh3_global") ? `${krDiff.diff_download.url_prefix}` : ""
+                    game: (biz !== "bh3_global" && biz !== "hyg_global") ? `${gameDiff.diff_download.url_prefix}` : "",
+                    en_us: (biz !== "bh3_global" && biz !== "hyg_global") ? `${enDiff.diff_download.url_prefix}` : "",
+                    zh_cn: (biz !== "bh3_global" && biz !== "hyg_global") ? `${cnDiff.diff_download.url_prefix}` : "",
+                    ja_jp: (biz !== "bh3_global" && biz !== "hyg_global") ? `${jpDiff.diff_download.url_prefix}` : "",
+                    ko_kr: (biz !== "bh3_global" && biz !== "hyg_global") ? `${krDiff.diff_download.url_prefix}` : ""
                 }
             }
 
@@ -1099,4 +1099,4 @@ generateManifest("hkrpg_global").then(r => r && writeFileSync(hsrpath, JSON.stri
 generateManifest("nap_global").then(r => r && writeFileSync(zzzpath, JSON.stringify(r, null, 2), {encoding: "utf8"}));
 generateManifest("bh3_global").then(r => r && writeFileSync(bhpath, JSON.stringify(r, null, 2), {encoding: "utf8"}));
 //generateManifest("abc_global").then(r => r && writeFileSync(hnapath, JSON.stringify(r, null, 2), {encoding: "utf8"}));
-//generateManifest("hyg_global").then(r => r && writeFileSync(pppath, JSON.stringify(r, null, 2), {encoding: "utf8"}));
+generateManifest("hyg_global").then(r => r && writeFileSync(pppath, JSON.stringify(r, null, 2), {encoding: "utf8"}));
