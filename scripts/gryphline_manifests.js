@@ -146,8 +146,8 @@ async function generateManifest(biz) {
                         proton_compat_config: efcompat,
                         override_runner: {
                             linux: {
-                                enabled: true,
-                                runner_version: "11.0-20261016-proton-twintail"
+                                enabled: false,
+                                runner_version: ""
                             },
                             macos: {
                                 enabled: false,
