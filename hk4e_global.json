@@ -2,8 +2,186 @@
   "version": 1,
   "display_name": "GenshinImpact (Global)",
   "biz": "hk4e_global",
-  "latest_version": "7.2.0",
+  "latest_version": "7.3.0",
   "game_versions": [
+    {
+      "metadata": {
+        "versioned_name": "GenshinImpact 7.3.0 (Global)",
+        "version": "7.3.0",
+        "download_mode": "DOWNLOAD_MODE_CHUNK",
+        "game_hash": "",
+        "index_file": "",
+        "res_list_url": "https://autopatchhk.yuanshen.com/client_app/sophon/chunks/cxhpq4g4rgg0/BtRWXiaLg4hN",
+        "diff_list_url": {
+          "game": "https://autopatchhk.yuanshen.com/client_app/sophon/diffs/cxhpq4g4rgg0/wnEd03ggr5W5/10016",
+          "en_us": "https://autopatchhk.yuanshen.com/client_app/sophon/diffs/cxhpq4g4rgg0/wnEd03ggr5W5/10018",
+          "zh_cn": "https://autopatchhk.yuanshen.com/client_app/sophon/diffs/cxhpq4g4rgg0/wnEd03ggr5W5/10017",
+          "ja_jp": "https://autopatchhk.yuanshen.com/client_app/sophon/diffs/cxhpq4g4rgg0/wnEd03ggr5W5/10020",
+          "ko_kr": "https://autopatchhk.yuanshen.com/client_app/sophon/diffs/cxhpq4g4rgg0/wnEd03ggr5W5/10019"
+        }
+      },
+      "assets": {
+        "game_icon": "https://fastcdn.hoyoverse.com/static-resource-v2/2024/05/30/2e81b12276a2260c10133124e6ead00e_127960437642481968.png",
+        "game_background": "https://launcher-webstatic.hoyoverse.com/launcher-public/2026/12/15/20b0e78434c12353f498f092c5898e18_8815557064942772743.webp",
+        "game_live_background": "https://launcher-webstatic.hoyoverse.com/launcher-public/2026/12/15/9679334292af6603a97c737ce4926f99_3207656791194587714.webm"
+      },
+      "game": {
+        "full": [
+          {
+            "file_url": "https://autopatchhk.yuanshen.com/client_app/sophon/manifests/cxhpq4g4rgg0/BtRWXiaLg4hN/manifest_dfa2d93d0a011478_31bbfe8ed803d419e20c9b8b5ce93738",
+            "compressed_size": "138776249395",
+            "decompressed_size": "142786177719",
+            "file_hash": "31bbfe8ed803d419e20c9b8b5ce93738",
+            "file_path": "https://autopatchhk.yuanshen.com/client_app/sophon/chunks/cxhpq4g4rgg0/BtRWXiaLg4hN",
+            "region_code": ""
+          }
+        ],
+        "diff": [
+          {
+            "file_url": "https://autopatchhk.yuanshen.com/client_app/sophon/manifests/cxhpq4g4rgg0/wnEd03ggr5W5/manifest_28fc188ee0126e07_f3e0e0889c5f35385474465e6ef0bf27",
+            "compressed_size": "10508574100",
+            "decompressed_size": "10508574100",
+            "file_hash": "f3e0e0889c5f35385474465e6ef0bf27",
+            "file_path": "https://autopatchhk.yuanshen.com/client_app/sophon/diffs/cxhpq4g4rgg0/wnEd03ggr5W5/10016",
+            "diff_type": "ldiff",
+            "original_version": "7.2.0",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://autopatchhk.yuanshen.com/client_app/sophon/manifests/cxhpq4g4rgg0/wnEd03ggr5W5/manifest_28fc188ee0126e07_f3e0e0889c5f35385474465e6ef0bf27",
+            "compressed_size": "15494760431",
+            "decompressed_size": "15494760431",
+            "file_hash": "f3e0e0889c5f35385474465e6ef0bf27",
+            "file_path": "https://autopatchhk.yuanshen.com/client_app/sophon/diffs/cxhpq4g4rgg0/wnEd03ggr5W5/10016",
+            "diff_type": "ldiff",
+            "original_version": "7.1.0",
+            "delete_files": []
+          }
+        ]
+      },
+      "audio": {
+        "full": [
+          {
+            "file_url": "https://autopatchhk.yuanshen.com/client_app/sophon/manifests/cxhpq4g4rgg0/BtRWXiaLg4hN/manifest_2aa41a14529f09e0_b9476828cc43d3cd53bbd54a0340b8dc",
+            "compressed_size": "19415829280",
+            "decompressed_size": "19417784463",
+            "file_hash": "b9476828cc43d3cd53bbd54a0340b8dc",
+            "file_path": "https://autopatchhk.yuanshen.com/client_app/sophon/chunks/cxhpq4g4rgg0/BtRWXiaLg4hN",
+            "language": "en-us",
+            "region_code": ""
+          },
+          {
+            "file_url": "https://autopatchhk.yuanshen.com/client_app/sophon/manifests/cxhpq4g4rgg0/BtRWXiaLg4hN/manifest_200f54854cbbe565_ca4ed193570f335a8438a6fb37e462c2",
+            "compressed_size": "15024120601",
+            "decompressed_size": "15025752452",
+            "file_hash": "ca4ed193570f335a8438a6fb37e462c2",
+            "file_path": "https://autopatchhk.yuanshen.com/client_app/sophon/chunks/cxhpq4g4rgg0/BtRWXiaLg4hN",
+            "language": "zh-cn",
+            "region_code": ""
+          },
+          {
+            "file_url": "https://autopatchhk.yuanshen.com/client_app/sophon/manifests/cxhpq4g4rgg0/BtRWXiaLg4hN/manifest_7b0d2753a98aeb32_61805d2edf886bb0982a7d61dad54ce8",
+            "compressed_size": "15819701978",
+            "decompressed_size": "15822565840",
+            "file_hash": "61805d2edf886bb0982a7d61dad54ce8",
+            "file_path": "https://autopatchhk.yuanshen.com/client_app/sophon/chunks/cxhpq4g4rgg0/BtRWXiaLg4hN",
+            "language": "ko-kr",
+            "region_code": ""
+          },
+          {
+            "file_url": "https://autopatchhk.yuanshen.com/client_app/sophon/manifests/cxhpq4g4rgg0/BtRWXiaLg4hN/manifest_3a421cdca01b197b_23a784ed1cfa57576b96c16b8a6a0ae5",
+            "compressed_size": "17844749445",
+            "decompressed_size": "17847039918",
+            "file_hash": "23a784ed1cfa57576b96c16b8a6a0ae5",
+            "file_path": "https://autopatchhk.yuanshen.com/client_app/sophon/chunks/cxhpq4g4rgg0/BtRWXiaLg4hN",
+            "language": "ja-jp",
+            "region_code": ""
+          }
+        ],
+        "diff": [
+          {
+            "file_url": "https://autopatchhk.yuanshen.com/client_app/sophon/manifests/cxhpq4g4rgg0/wnEd03ggr5W5/manifest_8b5ae4db60109027_babe9cf4dc4bcb369a93392820d4d906",
+            "compressed_size": "582347295",
+            "decompressed_size": "582347295",
+            "file_hash": "babe9cf4dc4bcb369a93392820d4d906",
+            "file_path": "https://autopatchhk.yuanshen.com/client_app/sophon/diffs/cxhpq4g4rgg0/wnEd03ggr5W5/10018",
+            "diff_type": "ldiff",
+            "original_version": "7.2.0",
+            "language": "en-us"
+          },
+          {
+            "file_url": "https://autopatchhk.yuanshen.com/client_app/sophon/manifests/cxhpq4g4rgg0/wnEd03ggr5W5/manifest_a4394edd23b5733d_2314fd8a6a53b24fe5f567d96ed59a44",
+            "compressed_size": "490895192",
+            "decompressed_size": "490895192",
+            "file_hash": "2314fd8a6a53b24fe5f567d96ed59a44",
+            "file_path": "https://autopatchhk.yuanshen.com/client_app/sophon/diffs/cxhpq4g4rgg0/wnEd03ggr5W5/10017",
+            "diff_type": "ldiff",
+            "original_version": "7.2.0",
+            "language": "zh-cn"
+          },
+          {
+            "file_url": "https://autopatchhk.yuanshen.com/client_app/sophon/manifests/cxhpq4g4rgg0/wnEd03ggr5W5/manifest_8542929a1dcc0013_f7210af0b202d3a47ddf86ad874e56ab",
+            "compressed_size": "522148743",
+            "decompressed_size": "522148743",
+            "file_hash": "f7210af0b202d3a47ddf86ad874e56ab",
+            "file_path": "https://autopatchhk.yuanshen.com/client_app/sophon/diffs/cxhpq4g4rgg0/wnEd03ggr5W5/10019",
+            "diff_type": "ldiff",
+            "original_version": "7.2.0",
+            "language": "ko-kr"
+          },
+          {
+            "file_url": "https://autopatchhk.yuanshen.com/client_app/sophon/manifests/cxhpq4g4rgg0/wnEd03ggr5W5/manifest_a608ee7d800b3d98_ad817b985058b3409e9ec04a128a7e29",
+            "compressed_size": "610894223",
+            "decompressed_size": "610894223",
+            "file_hash": "ad817b985058b3409e9ec04a128a7e29",
+            "file_path": "https://autopatchhk.yuanshen.com/client_app/sophon/diffs/cxhpq4g4rgg0/wnEd03ggr5W5/10020",
+            "diff_type": "ldiff",
+            "original_version": "7.2.0",
+            "language": "ja-jp"
+          },
+          {
+            "file_url": "https://autopatchhk.yuanshen.com/client_app/sophon/manifests/cxhpq4g4rgg0/wnEd03ggr5W5/manifest_8b5ae4db60109027_babe9cf4dc4bcb369a93392820d4d906",
+            "compressed_size": "1112887203",
+            "decompressed_size": "1112887203",
+            "file_hash": "babe9cf4dc4bcb369a93392820d4d906",
+            "file_path": "https://autopatchhk.yuanshen.com/client_app/sophon/diffs/cxhpq4g4rgg0/wnEd03ggr5W5/10018",
+            "diff_type": "ldiff",
+            "original_version": "7.1.0",
+            "language": "en-us"
+          },
+          {
+            "file_url": "https://autopatchhk.yuanshen.com/client_app/sophon/manifests/cxhpq4g4rgg0/wnEd03ggr5W5/manifest_a4394edd23b5733d_2314fd8a6a53b24fe5f567d96ed59a44",
+            "compressed_size": "930327332",
+            "decompressed_size": "930327332",
+            "file_hash": "2314fd8a6a53b24fe5f567d96ed59a44",
+            "file_path": "https://autopatchhk.yuanshen.com/client_app/sophon/diffs/cxhpq4g4rgg0/wnEd03ggr5W5/10017",
+            "diff_type": "ldiff",
+            "original_version": "7.1.0",
+            "language": "zh-cn"
+          },
+          {
+            "file_url": "https://autopatchhk.yuanshen.com/client_app/sophon/manifests/cxhpq4g4rgg0/wnEd03ggr5W5/manifest_8542929a1dcc0013_f7210af0b202d3a47ddf86ad874e56ab",
+            "compressed_size": "1019144988",
+            "decompressed_size": "1019144988",
+            "file_hash": "f7210af0b202d3a47ddf86ad874e56ab",
+            "file_path": "https://autopatchhk.yuanshen.com/client_app/sophon/diffs/cxhpq4g4rgg0/wnEd03ggr5W5/10019",
+            "diff_type": "ldiff",
+            "original_version": "7.1.0",
+            "language": "ko-kr"
+          },
+          {
+            "file_url": "https://autopatchhk.yuanshen.com/client_app/sophon/manifests/cxhpq4g4rgg0/wnEd03ggr5W5/manifest_a608ee7d800b3d98_ad817b985058b3409e9ec04a128a7e29",
+            "compressed_size": "1234493304",
+            "decompressed_size": "1234493304",
+            "file_hash": "ad817b985058b3409e9ec04a128a7e29",
+            "file_path": "https://autopatchhk.yuanshen.com/client_app/sophon/diffs/cxhpq4g4rgg0/wnEd03ggr5W5/10020",
+            "diff_type": "ldiff",
+            "original_version": "7.1.0",
+            "language": "ja-jp"
+          }
+        ]
+      }
+    },
     {
       "metadata": {
         "versioned_name": "GenshinImpact 7.2.0 (Global)",
@@ -3660,8 +3838,8 @@
   },
   "assets": {
     "game_icon": "https://fastcdn.hoyoverse.com/static-resource-v2/2024/05/30/2e81b12276a2260c10133124e6ead00e_127960437642481968.png",
-    "game_background": "https://launcher-webstatic.hoyoverse.com/launcher-public/2026/11/23/b84ebf1d8aee4cab929395c3379af262_4973967156223102248.webp",
-    "game_live_background": ""
+    "game_background": "https://launcher-webstatic.hoyoverse.com/launcher-public/2026/12/15/20b0e78434c12353f498f092c5898e18_8815557064942772743.webp",
+    "game_live_background": "https://launcher-webstatic.hoyoverse.com/launcher-public/2026/12/15/9679334292af6603a97c737ce4926f99_3207656791194587714.webm"
   },
   "telemetry_hosts": [
     "log-upload-os.hoyoverse.com",
@@ -3729,178 +3907,6 @@
       "steam_appid_txt": "",
       "steam_api_dll": ""
     },
-    "preload": {
-      "metadata": {
-        "versioned_name": "GenshinImpact 7.3.0 Preload (Global)",
-        "version": "7.3.0",
-        "download_mode": "DOWNLOAD_MODE_CHUNK",
-        "game_hash": "",
-        "index_file": "",
-        "res_list_url": "https://autopatchhk.yuanshen.com/client_app/sophon/chunks/cxhpq4g4rgg0/BtRWXiaLg4hN",
-        "diff_list_url": {
-          "game": "https://autopatchhk.yuanshen.com/client_app/sophon/diffs/cxhpq4g4rgg0/wnEd03ggr5W5/10016",
-          "en_us": "https://autopatchhk.yuanshen.com/client_app/sophon/diffs/cxhpq4g4rgg0/wnEd03ggr5W5/10018",
-          "zh_cn": "https://autopatchhk.yuanshen.com/client_app/sophon/diffs/cxhpq4g4rgg0/wnEd03ggr5W5/10017",
-          "ja_jp": "https://autopatchhk.yuanshen.com/client_app/sophon/diffs/cxhpq4g4rgg0/wnEd03ggr5W5/10020",
-          "ko_kr": "https://autopatchhk.yuanshen.com/client_app/sophon/diffs/cxhpq4g4rgg0/wnEd03ggr5W5/10019"
-        }
-      },
-      "game": {
-        "full": [
-          {
-            "file_url": "https://autopatchhk.yuanshen.com/client_app/sophon/manifests/cxhpq4g4rgg0/BtRWXiaLg4hN/manifest_dfa2d93d0a011478_31bbfe8ed803d419e20c9b8b5ce93738",
-            "compressed_size": "138776249395",
-            "decompressed_size": "142786177719",
-            "file_hash": "31bbfe8ed803d419e20c9b8b5ce93738",
-            "file_path": "https://autopatchhk.yuanshen.com/client_app/sophon/chunks/cxhpq4g4rgg0/BtRWXiaLg4hN",
-            "region_code": ""
-          }
-        ],
-        "diff": [
-          {
-            "file_url": "https://autopatchhk.yuanshen.com/client_app/sophon/manifests/cxhpq4g4rgg0/wnEd03ggr5W5/manifest_28fc188ee0126e07_f3e0e0889c5f35385474465e6ef0bf27",
-            "compressed_size": "10508574100",
-            "decompressed_size": "10508574100",
-            "file_hash": "f3e0e0889c5f35385474465e6ef0bf27",
-            "file_path": "https://autopatchhk.yuanshen.com/client_app/sophon/diffs/cxhpq4g4rgg0/wnEd03ggr5W5/10016",
-            "diff_type": "ldiff",
-            "original_version": "7.2.0",
-            "delete_files": []
-          },
-          {
-            "file_url": "https://autopatchhk.yuanshen.com/client_app/sophon/manifests/cxhpq4g4rgg0/wnEd03ggr5W5/manifest_28fc188ee0126e07_f3e0e0889c5f35385474465e6ef0bf27",
-            "compressed_size": "15494760431",
-            "decompressed_size": "15494760431",
-            "file_hash": "f3e0e0889c5f35385474465e6ef0bf27",
-            "file_path": "https://autopatchhk.yuanshen.com/client_app/sophon/diffs/cxhpq4g4rgg0/wnEd03ggr5W5/10016",
-            "diff_type": "ldiff",
-            "original_version": "7.1.0",
-            "delete_files": []
-          }
-        ]
-      },
-      "audio": {
-        "full": [
-          {
-            "file_url": "https://autopatchhk.yuanshen.com/client_app/sophon/manifests/cxhpq4g4rgg0/BtRWXiaLg4hN/manifest_2aa41a14529f09e0_b9476828cc43d3cd53bbd54a0340b8dc",
-            "compressed_size": "19415829280",
-            "decompressed_size": "19417784463",
-            "file_hash": "b9476828cc43d3cd53bbd54a0340b8dc",
-            "file_path": "https://autopatchhk.yuanshen.com/client_app/sophon/chunks/cxhpq4g4rgg0/BtRWXiaLg4hN",
-            "language": "en-us",
-            "region_code": ""
-          },
-          {
-            "file_url": "https://autopatchhk.yuanshen.com/client_app/sophon/manifests/cxhpq4g4rgg0/BtRWXiaLg4hN/manifest_200f54854cbbe565_ca4ed193570f335a8438a6fb37e462c2",
-            "compressed_size": "15024120601",
-            "decompressed_size": "15025752452",
-            "file_hash": "ca4ed193570f335a8438a6fb37e462c2",
-            "file_path": "https://autopatchhk.yuanshen.com/client_app/sophon/chunks/cxhpq4g4rgg0/BtRWXiaLg4hN",
-            "language": "zh-cn",
-            "region_code": ""
-          },
-          {
-            "file_url": "https://autopatchhk.yuanshen.com/client_app/sophon/manifests/cxhpq4g4rgg0/BtRWXiaLg4hN/manifest_7b0d2753a98aeb32_61805d2edf886bb0982a7d61dad54ce8",
-            "compressed_size": "15819701978",
-            "decompressed_size": "15822565840",
-            "file_hash": "61805d2edf886bb0982a7d61dad54ce8",
-            "file_path": "https://autopatchhk.yuanshen.com/client_app/sophon/chunks/cxhpq4g4rgg0/BtRWXiaLg4hN",
-            "language": "ko-kr",
-            "region_code": ""
-          },
-          {
-            "file_url": "https://autopatchhk.yuanshen.com/client_app/sophon/manifests/cxhpq4g4rgg0/BtRWXiaLg4hN/manifest_3a421cdca01b197b_23a784ed1cfa57576b96c16b8a6a0ae5",
-            "compressed_size": "17844749445",
-            "decompressed_size": "17847039918",
-            "file_hash": "23a784ed1cfa57576b96c16b8a6a0ae5",
-            "file_path": "https://autopatchhk.yuanshen.com/client_app/sophon/chunks/cxhpq4g4rgg0/BtRWXiaLg4hN",
-            "language": "ja-jp",
-            "region_code": ""
-          }
-        ],
-        "diff": [
-          {
-            "file_url": "https://autopatchhk.yuanshen.com/client_app/sophon/manifests/cxhpq4g4rgg0/wnEd03ggr5W5/manifest_8b5ae4db60109027_babe9cf4dc4bcb369a93392820d4d906",
-            "compressed_size": "582347295",
-            "decompressed_size": "582347295",
-            "file_hash": "babe9cf4dc4bcb369a93392820d4d906",
-            "file_path": "https://autopatchhk.yuanshen.com/client_app/sophon/diffs/cxhpq4g4rgg0/wnEd03ggr5W5/10018",
-            "diff_type": "ldiff",
-            "original_version": "7.2.0",
-            "language": "en-us"
-          },
-          {
-            "file_url": "https://autopatchhk.yuanshen.com/client_app/sophon/manifests/cxhpq4g4rgg0/wnEd03ggr5W5/manifest_a4394edd23b5733d_2314fd8a6a53b24fe5f567d96ed59a44",
-            "compressed_size": "490895192",
-            "decompressed_size": "490895192",
-            "file_hash": "2314fd8a6a53b24fe5f567d96ed59a44",
-            "file_path": "https://autopatchhk.yuanshen.com/client_app/sophon/diffs/cxhpq4g4rgg0/wnEd03ggr5W5/10017",
-            "diff_type": "ldiff",
-            "original_version": "7.2.0",
-            "language": "zh-cn"
-          },
-          {
-            "file_url": "https://autopatchhk.yuanshen.com/client_app/sophon/manifests/cxhpq4g4rgg0/wnEd03ggr5W5/manifest_8542929a1dcc0013_f7210af0b202d3a47ddf86ad874e56ab",
-            "compressed_size": "522148743",
-            "decompressed_size": "522148743",
-            "file_hash": "f7210af0b202d3a47ddf86ad874e56ab",
-            "file_path": "https://autopatchhk.yuanshen.com/client_app/sophon/diffs/cxhpq4g4rgg0/wnEd03ggr5W5/10019",
-            "diff_type": "ldiff",
-            "original_version": "7.2.0",
-            "language": "ko-kr"
-          },
-          {
-            "file_url": "https://autopatchhk.yuanshen.com/client_app/sophon/manifests/cxhpq4g4rgg0/wnEd03ggr5W5/manifest_a608ee7d800b3d98_ad817b985058b3409e9ec04a128a7e29",
-            "compressed_size": "610894223",
-            "decompressed_size": "610894223",
-            "file_hash": "ad817b985058b3409e9ec04a128a7e29",
-            "file_path": "https://autopatchhk.yuanshen.com/client_app/sophon/diffs/cxhpq4g4rgg0/wnEd03ggr5W5/10020",
-            "diff_type": "ldiff",
-            "original_version": "7.2.0",
-            "language": "ja-jp"
-          },
-          {
-            "file_url": "https://autopatchhk.yuanshen.com/client_app/sophon/manifests/cxhpq4g4rgg0/wnEd03ggr5W5/manifest_8b5ae4db60109027_babe9cf4dc4bcb369a93392820d4d906",
-            "compressed_size": "1112887203",
-            "decompressed_size": "1112887203",
-            "file_hash": "babe9cf4dc4bcb369a93392820d4d906",
-            "file_path": "https://autopatchhk.yuanshen.com/client_app/sophon/diffs/cxhpq4g4rgg0/wnEd03ggr5W5/10018",
-            "diff_type": "ldiff",
-            "original_version": "7.1.0",
-            "language": "en-us"
-          },
-          {
-            "file_url": "https://autopatchhk.yuanshen.com/client_app/sophon/manifests/cxhpq4g4rgg0/wnEd03ggr5W5/manifest_a4394edd23b5733d_2314fd8a6a53b24fe5f567d96ed59a44",
-            "compressed_size": "930327332",
-            "decompressed_size": "930327332",
-            "file_hash": "2314fd8a6a53b24fe5f567d96ed59a44",
-            "file_path": "https://autopatchhk.yuanshen.com/client_app/sophon/diffs/cxhpq4g4rgg0/wnEd03ggr5W5/10017",
-            "diff_type": "ldiff",
-            "original_version": "7.1.0",
-            "language": "zh-cn"
-          },
-          {
-            "file_url": "https://autopatchhk.yuanshen.com/client_app/sophon/manifests/cxhpq4g4rgg0/wnEd03ggr5W5/manifest_8542929a1dcc0013_f7210af0b202d3a47ddf86ad874e56ab",
-            "compressed_size": "1019144988",
-            "decompressed_size": "1019144988",
-            "file_hash": "f7210af0b202d3a47ddf86ad874e56ab",
-            "file_path": "https://autopatchhk.yuanshen.com/client_app/sophon/diffs/cxhpq4g4rgg0/wnEd03ggr5W5/10019",
-            "diff_type": "ldiff",
-            "original_version": "7.1.0",
-            "language": "ko-kr"
-          },
-          {
-            "file_url": "https://autopatchhk.yuanshen.com/client_app/sophon/manifests/cxhpq4g4rgg0/wnEd03ggr5W5/manifest_a608ee7d800b3d98_ad817b985058b3409e9ec04a128a7e29",
-            "compressed_size": "1234493304",
-            "decompressed_size": "1234493304",
-            "file_hash": "ad817b985058b3409e9ec04a128a7e29",
-            "file_path": "https://autopatchhk.yuanshen.com/client_app/sophon/diffs/cxhpq4g4rgg0/wnEd03ggr5W5/10020",
-            "diff_type": "ldiff",
-            "original_version": "7.1.0",
-            "language": "ja-jp"
-          }
-        ]
-      }
-    }
+    "preload": {}
   }
 }
