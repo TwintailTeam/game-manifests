@@ -22,7 +22,7 @@
       },
       "assets": {
         "game_icon": "https://fastcdn.hoyoverse.com/static-resource-v2/2024/05/30/2e81b12276a2260c10133124e6ead00e_127960437642481968.png",
-        "game_background": "https://launcher-webstatic.hoyoverse.com/launcher-public/2026/12/15/20b0e78434c12353f498f092c5898e18_8815557064942772743.webp",
+        "game_background": "https://launcher-webstatic.hoyoverse.com/launcher-public/2026/12/17/643ee357f865ad9ef1b1ace76574e270_2799933792572858066.webp",
         "game_live_background": "https://launcher-webstatic.hoyoverse.com/launcher-public/2026/12/16/582bd9b48d13ca7bcc5efbc49a73ae05_5246673539034653075.webm"
       },
       "game": {
@@ -3838,7 +3838,7 @@
   },
   "assets": {
     "game_icon": "https://fastcdn.hoyoverse.com/static-resource-v2/2024/05/30/2e81b12276a2260c10133124e6ead00e_127960437642481968.png",
-    "game_background": "https://launcher-webstatic.hoyoverse.com/launcher-public/2026/12/15/20b0e78434c12353f498f092c5898e18_8815557064942772743.webp",
+    "game_background": "https://launcher-webstatic.hoyoverse.com/launcher-public/2026/12/17/643ee357f865ad9ef1b1ace76574e270_2799933792572858066.webp",
     "game_live_background": "https://launcher-webstatic.hoyoverse.com/launcher-public/2026/12/16/582bd9b48d13ca7bcc5efbc49a73ae05_5246673539034653075.webm"
   },
   "telemetry_hosts": [

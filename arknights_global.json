@@ -2,8 +2,47 @@
   "version": 1,
   "display_name": "Arknights (Global)",
   "biz": "arknights_global",
-  "latest_version": "042.0.0",
+  "latest_version": "043.0.0",
   "game_versions": [
+    {
+      "metadata": {
+        "versioned_name": "Arknights 043.0.0 (Global)",
+        "version": "043.0.0",
+        "download_mode": "DOWNLOAD_MODE_RAW",
+        "game_hash": "",
+        "index_file": "https://launcher-pkg-ark-en.yo-star.com/zip_online_config_json/043.0.00B7SxN2S.json",
+        "res_list_url": "https://launcher-pkg-ark-en.yo-star.com/Arknights_EN-043.0.0-game",
+        "diff_list_url": {
+          "game": "",
+          "en_us": "",
+          "zh_cn": "",
+          "ja_jp": "",
+          "ko_kr": ""
+        }
+      },
+      "assets": {
+        "game_icon": "https://cdn2.steamgriddb.com/icon_thumb/7298332f04ac004a0ca44cc69ecf6f6b.png",
+        "game_background": "https://launcher-pkg-ark-en.yo-star.com/prod/Arknights_EN/launcher_background_img/6ad7542eb48027291cf7b84a0f4f76a6.jpg",
+        "game_live_background": ""
+      },
+      "game": {
+        "full": [
+          {
+            "file_url": "https://launcher-pkg-ark-en.yo-star.com/zip_online_config_json/043.0.00B7SxN2S.json",
+            "compressed_size": "5996170445",
+            "decompressed_size": "5996170445",
+            "file_hash": "",
+            "file_path": "",
+            "region_code": ""
+          }
+        ],
+        "diff": []
+      },
+      "audio": {
+        "full": [],
+        "diff": []
+      }
+    },
     {
       "metadata": {
         "versioned_name": "Arknights 042.0.0 (Global)",
@@ -92,7 +131,7 @@
   },
   "assets": {
     "game_icon": "https://cdn2.steamgriddb.com/icon_thumb/7298332f04ac004a0ca44cc69ecf6f6b.png",
-    "game_background": "https://launcher-pkg-ark-en.yo-star.com/prod/Arknights_EN/launcher_background_img/3e82025a32064c60c13a12c030514ec8.png",
+    "game_background": "https://launcher-pkg-ark-en.yo-star.com/prod/Arknights_EN/launcher_background_img/6ad7542eb48027291cf7b84a0f4f76a6.jpg",
     "game_live_background": ""
   },
   "telemetry_hosts": [
