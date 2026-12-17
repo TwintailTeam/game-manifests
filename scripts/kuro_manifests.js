@@ -8,9 +8,9 @@ let INDEX = {
         icon: "https://cdn2.steamgriddb.com/icon_thumb/9d435d2e017f7a7384f4e1c6a6f2d169.png"
     },
     pgr: {
-        game: "https://prod-alicdn-gamestarter.kurogame.com/launcher/game/G143/50015_LWdk9D2Ep9mpJmqBZZkcPBU2YNraEWBQ/index.json",
-        launcher: "https://prod-alicdn-gamestarter.kurogame.com/launcher/launcher/50015_LWdk9D2Ep9mpJmqBZZkcPBU2YNraEWBQ/G143/index.json",
-        cdn: "https://zspms-alicdn-gamestarter.kurogame.net",
+        game: "https://prod-alicdn-gamestarter.kurogame.com/launcher/game/50004_P7xcUZnEr1AXIGON25E6KjpOgTlVrg6e/G143/en/index.json",
+        background: "https://prod-alicdn-gamestarter.kurogame.com/launcher/game/50004_P7xcUZnEr1AXIGON25E6KjpOgTlVrg6e/G143/en/background",
+        cdn: "https://zspms-akcdn-gamestarter.pgr-game.com",
         icon: "https://cdn2.steamgriddb.com/icon/528559760de976ac94d5237046a7f9fe/32/96x96.png"
     }
 };
@@ -31,66 +31,29 @@ let pgrcompat = ["noxalia"];
 let pgrminrunners = [];
 let pgrtricks = ["vcrun2022", "corefonts"];
 let pgrgraphicsapi = [{value: "-force-d3d11", name: "DirectX 11"}, {value: "-force-d3d12", name: "DirectX 12"}];
+let pgrpacks = ["default"];
 
 async function queryIndex(biz) {
-    let rsp = await fetch((biz === "wuwa_global") ? `${INDEX.wuwa.game}` : `${INDEX.pgr.game}`);
+    let idx = (biz === "wuwa_global") ? INDEX.wuwa : INDEX.pgr;
+    let rsp = await fetch(`${idx.game}`);
     if (rsp.status !== 200) return null;
     let r = await rsp.json();
 
-    let bgcdn = "";
-    if (biz === "wuwa_global") {
-        bgcdn = `${INDEX.wuwa.background}/${r.config.functionCode.background}/en.json`;
-    } else {
-        let rsp1 = await fetch(`${INDEX.pgr.launcher}`);
-        if (rsp1.status !== 200) return null;
-        let r1 = await rsp1.json();
-        bgcdn = `https://prod-alicdn-gamestarter.kurogame.com/launcher/50015_LWdk9D2Ep9mpJmqBZZkcPBU2YNraEWBQ/G143/background/${r1.functionCode.background}/en.json`;
-    }
-    let rsp2 = await fetch(`${bgcdn}`);
+    let rsp2 = await fetch(`${idx.background}/${r.config.functionCode.background}/en.json`);
     if (rsp2.status !== 200) return null;
     let r2 = await rsp2.json();
-    let cdnbase = (biz === "wuwa_global") ? `${INDEX.wuwa.cdn}` : `${INDEX.pgr.cdn}`;
-    if (biz === "wuwa_global") return queryWuwaPacks(r, r2, cdnbase);
-    let preload = {};
-
-    if (r.hasOwnProperty("predownload")) {
-        preload = {
-            resource_base: `${cdnbase}/${r.predownload.resourcesBasePath}`,
-            resources_list: `${cdnbase}/${r.predownload.resources}`,
-            version: r.predownload.version,
-            previous_version: "",
-            current_version: r.predownload.version,
-            index_file: `${cdnbase}/${r.predownload.config.indexFile}`,
-            version_size: {compressed_size: r.predownload.config.size, decompressed_size: r.predownload.config.unCompressSize},
-            patch_config: r.predownload.config.patchConfig
-        };
-    }
-
-    return {
-        background_url: r2.firstFrameImage,
-        background_video_url: (r2.backgroundFileType === 2) ? r2.backgroundFile : "",
-        icon_url: (biz === "wuwa_global") ? `${INDEX.wuwa.icon}` : `${INDEX.pgr.icon}`,
-        latest_resource_base: `${cdnbase}/${r.default.resourcesBasePath}`,
-        latest_resources_list: `${cdnbase}/${r.default.resources}`,
-        latest_version: r.default.version,
-        previous_version: "",
-        current_version: r.default.version,
-        exe_file: r.keyFileCheckList[0],
-        latest_index_file: `${cdnbase}/${r.default.config.indexFile}`,
-        latest_version_size: {compressed_size: r.default.config.size, decompressed_size: r.default.config.unCompressSize},
-        patch_config: r.default.config.patchConfig,
-        preload: preload
-    }
+    return queryPacks(r, r2, idx, (biz === "wuwa_global") ? wuwapacks : pgrpacks);
 }
 
-function pickPacks(resourcePacks, cdnbase) {
+function pickPacks(resourcePacks, cdnbase, names) {
     let out = [];
     if (!resourcePacks) return out;
-    wuwapacks.forEach(name => {
+    names.forEach(name => {
         let p = resourcePacks[name];
         if (!p) return;
         out.push({
             name: name,
+            cdn: cdnbase,
             version: p.version,
             index_file: `${cdnbase}/${p.indexFile}`,
             index_file_md5: p.indexFileMd5 || "",
@@ -102,14 +65,14 @@ function pickPacks(resourcePacks, cdnbase) {
     return out;
 }
 
-function queryWuwaPacks(r, r2, cdnbase) {
-    let packs = pickPacks(r.resourcePacks, cdnbase);
+function queryPacks(r, r2, idx, names) {
+    let packs = pickPacks(r.resourcePacks, idx.cdn, names);
     if (packs.length === 0) return null;
     let main = packs[0];
 
     let preload = {};
     if (r.predownload) {
-        let ppacks = pickPacks(r.predownload.resourcePacks || r.predownload, cdnbase);
+        let ppacks = pickPacks(r.predownload.resourcePacks || r.predownload, idx.cdn, names);
         if (ppacks.length > 0) {
             preload = {
                 resource_base: ppacks[0].resource_base,
@@ -127,7 +90,7 @@ function queryWuwaPacks(r, r2, cdnbase) {
     return {
         background_url: r2.firstFrameImage,
         background_video_url: (r2.backgroundFileType === 2) ? r2.backgroundFile : "",
-        icon_url: `${INDEX.wuwa.icon}`,
+        icon_url: `${idx.icon}`,
         latest_resource_base: main.resource_base,
         latest_resources_list: "",
         latest_version: main.version,
@@ -376,11 +339,11 @@ function formatPackPackages(packs) {
 
         p.patch_config.forEach(e => {
             dg.push({
-                file_url: `${INDEX.wuwa.cdn}/${e.indexFile}`,
+                file_url: `${p.cdn}/${e.indexFile}`,
                 compressed_size: `${e.size}`,
                 decompressed_size: `${e.unCompressSize}`,
                 file_hash: `${e.indexFileMd5}`,
-                file_path: `${INDEX.wuwa.cdn}/${e.baseUrl}`,
+                file_path: `${p.cdn}/${e.baseUrl}`,
                 diff_type: "krdiff",
                 original_version: e.version,
                 delete_files: []

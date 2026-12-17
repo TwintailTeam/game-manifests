@@ -2,8 +2,148 @@
   "version": 1,
   "display_name": "PunishingGrayRaven (Global)",
   "biz": "pgr_global",
-  "latest_version": "4.9.0",
+  "latest_version": "7.0.0",
   "game_versions": [
+    {
+      "metadata": {
+        "versioned_name": "PunishingGrayRaven 7.0.0 (Global)",
+        "version": "7.0.0",
+        "download_mode": "DOWNLOAD_MODE_RAW",
+        "game_hash": "",
+        "index_file": "https://zspms-akcdn-gamestarter.pgr-game.com/launcher/game/G143/50004/7.0.0/aedb1c69a793448297f4d547719412a9/default/indexFile.json",
+        "res_list_url": "https://zspms-akcdn-gamestarter.pgr-game.com/launcher/game/G143/50004/7.0.0/fe16131268ac4c91a419eaeba50c536f/zip",
+        "diff_list_url": {
+          "game": "",
+          "en_us": "",
+          "zh_cn": "",
+          "ja_jp": "",
+          "ko_kr": ""
+        }
+      },
+      "assets": {
+        "game_icon": "https://cdn2.steamgriddb.com/icon/528559760de976ac94d5237046a7f9fe/32/96x96.png",
+        "game_background": "https://zspms-txcdn-gamestarter.pgr-game.com/launcher/game/50004/G143/en/assets/background/20261210/f74c87372e3a46d1826a68719955fe7e.webp",
+        "game_live_background": "https://zspms-txcdn-gamestarter.pgr-game.com/launcher/game/50004/G143/en/assets/background/20261210/2f189b3a79204b9d8b4c59f6b39ba9e9.mp4"
+      },
+      "game": {
+        "full": [
+          {
+            "file_url": "https://zspms-akcdn-gamestarter.pgr-game.com/launcher/game/G143/50004/7.0.0/aedb1c69a793448297f4d547719412a9/default/indexFile.json",
+            "compressed_size": "73039152231",
+            "decompressed_size": "73039152231",
+            "file_hash": "00f188748b5f4aa641e236fbe5bd1158",
+            "file_path": "https://zspms-akcdn-gamestarter.pgr-game.com/launcher/game/G143/50004/7.0.0/fe16131268ac4c91a419eaeba50c536f/zip",
+            "region_code": ""
+          }
+        ],
+        "diff": [
+          {
+            "file_url": "https://zspms-akcdn-gamestarter.pgr-game.com/launcher/game/G143/50004/7.0.0/aedb1c69a793448297f4d547719412a9/default/4.8.0/indexFile.json",
+            "compressed_size": "71475295250",
+            "decompressed_size": "9410576822",
+            "file_hash": "b4a5f2a7b82c9d6b37417fc4d4686dfa",
+            "file_path": "https://zspms-akcdn-gamestarter.pgr-game.com/launcher/game/G143/50004/7.0.0/aedb1c69a793448297f4d547719412a9/default/4.8.0/resources",
+            "diff_type": "krdiff",
+            "original_version": "4.8.0",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://zspms-akcdn-gamestarter.pgr-game.com/launcher/game/G143/50004/7.0.0/aedb1c69a793448297f4d547719412a9/default/4.9.0/indexFile.json",
+            "compressed_size": "7167165025",
+            "decompressed_size": "17287996471",
+            "file_hash": "755171efea98b3853f8f796fca110ac9",
+            "file_path": "https://zspms-akcdn-gamestarter.pgr-game.com/launcher/game/G143/50004/7.0.0/aedb1c69a793448297f4d547719412a9/default/4.9.0/resources",
+            "diff_type": "krdiff",
+            "original_version": "4.9.0",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://zspms-akcdn-gamestarter.pgr-game.com/launcher/game/G143/50004/7.0.0/aedb1c69a793448297f4d547719412a9/default/4.2.0/indexFile.json",
+            "compressed_size": "71477964498",
+            "decompressed_size": "9410576822",
+            "file_hash": "1f4078e7edbc433581eef3f48e3dfea2",
+            "file_path": "https://zspms-akcdn-gamestarter.pgr-game.com/launcher/game/G143/50004/7.0.0/aedb1c69a793448297f4d547719412a9/default/4.2.0/resources",
+            "diff_type": "krdiff",
+            "original_version": "4.2.0",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://zspms-akcdn-gamestarter.pgr-game.com/launcher/game/G143/50004/7.0.0/aedb1c69a793448297f4d547719412a9/default/4.1.1/indexFile.json",
+            "compressed_size": "71477982601",
+            "decompressed_size": "9410695993",
+            "file_hash": "0ca868a0d6dabdff308cc02d3873bbbc",
+            "file_path": "https://zspms-akcdn-gamestarter.pgr-game.com/launcher/game/G143/50004/7.0.0/aedb1c69a793448297f4d547719412a9/default/4.1.1/resources",
+            "diff_type": "krdiff",
+            "original_version": "4.1.1",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://zspms-akcdn-gamestarter.pgr-game.com/launcher/game/G143/50004/7.0.0/aedb1c69a793448297f4d547719412a9/default/4.3.0/indexFile.json",
+            "compressed_size": "71477964498",
+            "decompressed_size": "9410576822",
+            "file_hash": "9b4b351626081ad57f44ab42d2e8d2a9",
+            "file_path": "https://zspms-akcdn-gamestarter.pgr-game.com/launcher/game/G143/50004/7.0.0/aedb1c69a793448297f4d547719412a9/default/4.3.0/resources",
+            "diff_type": "krdiff",
+            "original_version": "4.3.0",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://zspms-akcdn-gamestarter.pgr-game.com/launcher/game/G143/50004/7.0.0/aedb1c69a793448297f4d547719412a9/default/4.1.0/indexFile.json",
+            "compressed_size": "71492383238",
+            "decompressed_size": "9412918339",
+            "file_hash": "fb53ad07728fd7b8d99207540b2fae7d",
+            "file_path": "https://zspms-akcdn-gamestarter.pgr-game.com/launcher/game/G143/50004/7.0.0/aedb1c69a793448297f4d547719412a9/default/4.1.0/resources",
+            "diff_type": "krdiff",
+            "original_version": "4.1.0",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://zspms-akcdn-gamestarter.pgr-game.com/launcher/game/G143/50004/7.0.0/aedb1c69a793448297f4d547719412a9/default/4.6.0/indexFile.json",
+            "compressed_size": "71477964498",
+            "decompressed_size": "9410576822",
+            "file_hash": "229d0afcb2a91e82dedc0bca47e38676",
+            "file_path": "https://zspms-akcdn-gamestarter.pgr-game.com/launcher/game/G143/50004/7.0.0/aedb1c69a793448297f4d547719412a9/default/4.6.0/resources",
+            "diff_type": "krdiff",
+            "original_version": "4.6.0",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://zspms-akcdn-gamestarter.pgr-game.com/launcher/game/G143/50004/7.0.0/aedb1c69a793448297f4d547719412a9/default/4.7.0/indexFile.json",
+            "compressed_size": "71477964498",
+            "decompressed_size": "9410576822",
+            "file_hash": "9eb5afa9f0dd54aeb61f230c63a8acb5",
+            "file_path": "https://zspms-akcdn-gamestarter.pgr-game.com/launcher/game/G143/50004/7.0.0/aedb1c69a793448297f4d547719412a9/default/4.7.0/resources",
+            "diff_type": "krdiff",
+            "original_version": "4.7.0",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://zspms-akcdn-gamestarter.pgr-game.com/launcher/game/G143/50004/7.0.0/aedb1c69a793448297f4d547719412a9/default/4.4.0/indexFile.json",
+            "compressed_size": "71477964498",
+            "decompressed_size": "9410576822",
+            "file_hash": "b386f9aa4bb8c79dd27e022c0243dac2",
+            "file_path": "https://zspms-akcdn-gamestarter.pgr-game.com/launcher/game/G143/50004/7.0.0/aedb1c69a793448297f4d547719412a9/default/4.4.0/resources",
+            "diff_type": "krdiff",
+            "original_version": "4.4.0",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://zspms-akcdn-gamestarter.pgr-game.com/launcher/game/G143/50004/7.0.0/aedb1c69a793448297f4d547719412a9/default/4.5.0/indexFile.json",
+            "compressed_size": "71477964498",
+            "decompressed_size": "9410576822",
+            "file_hash": "053fcfd74e33d6ad431f0689aa9bd334",
+            "file_path": "https://zspms-akcdn-gamestarter.pgr-game.com/launcher/game/G143/50004/7.0.0/aedb1c69a793448297f4d547719412a9/default/4.5.0/resources",
+            "diff_type": "krdiff",
+            "original_version": "4.5.0",
+            "delete_files": []
+          }
+        ]
+      },
+      "audio": {
+        "full": [],
+        "diff": []
+      }
+    },
     {
       "metadata": {
         "versioned_name": "PunishingGrayRaven 4.9.0 (Global)",
@@ -1672,8 +1812,8 @@
   },
   "assets": {
     "game_icon": "https://cdn2.steamgriddb.com/icon/528559760de976ac94d5237046a7f9fe/32/96x96.png",
-    "game_background": "https://zspms-alicdn-gamestarter.kurogame.net/launcher/clientUpload/pwzxiysqkrm93ow6h4.webp",
-    "game_live_background": "https://zspms-alicdn-gamestarter.kurogame.net/launcher/clientUpload/251h92td4gp53c5mhl.mp4"
+    "game_background": "https://zspms-txcdn-gamestarter.pgr-game.com/launcher/game/50004/G143/en/assets/background/20261210/f74c87372e3a46d1826a68719955fe7e.webp",
+    "game_live_background": "https://zspms-txcdn-gamestarter.pgr-game.com/launcher/game/50004/G143/en/assets/background/20261210/2f189b3a79204b9d8b4c59f6b39ba9e9.mp4"
   },
   "telemetry_hosts": [
     "pc.crashsight.wetest.net"
