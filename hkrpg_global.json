@@ -22,8 +22,8 @@
       },
       "assets": {
         "game_icon": "https://launcher-webstatic.hoyoverse.com/launcher-public/2026/05/14/4cc51f558225dba65cc875ecd642cfe2_3953701878866583418.png",
-        "game_background": "https://fastcdn.hoyoverse.com/static-resource-v2/2026/11/06/710a2f8876cd135cb631c8ea52b1341a_6140674871532348054.webp",
-        "game_live_background": "https://fastcdn.hoyoverse.com/static-resource-v2/2026/11/06/9a062ecd9e08884c85e56b578b53a658_1329093915683017185.webm"
+        "game_background": "https://fastcdn.hoyoverse.com/static-resource-v2/2026/12/18/bcf0691ba8052d7f74c2baab0082ed22_7156657778280872831.webp",
+        "game_live_background": "https://fastcdn.hoyoverse.com/static-resource-v2/2026/12/18/4cbf248ca699cfbac1a7d68c7244c663_1245618824020377393.webm"
       },
       "game": {
         "full": [
@@ -2454,8 +2454,8 @@
   },
   "assets": {
     "game_icon": "https://launcher-webstatic.hoyoverse.com/launcher-public/2026/05/14/4cc51f558225dba65cc875ecd642cfe2_3953701878866583418.png",
-    "game_background": "https://fastcdn.hoyoverse.com/static-resource-v2/2026/11/06/710a2f8876cd135cb631c8ea52b1341a_6140674871532348054.webp",
-    "game_live_background": "https://fastcdn.hoyoverse.com/static-resource-v2/2026/11/06/9a062ecd9e08884c85e56b578b53a658_1329093915683017185.webm"
+    "game_background": "https://fastcdn.hoyoverse.com/static-resource-v2/2026/12/18/bcf0691ba8052d7f74c2baab0082ed22_7156657778280872831.webp",
+    "game_live_background": "https://fastcdn.hoyoverse.com/static-resource-v2/2026/12/18/4cbf248ca699cfbac1a7d68c7244c663_1245618824020377393.webm"
   },
   "telemetry_hosts": [
     "log-upload-os.hoyoverse.com",
@@ -2513,6 +2513,128 @@
       "steam_appid_txt": "",
       "steam_api_dll": ""
     },
-    "preload": {}
+    "preload": {
+      "metadata": {
+        "versioned_name": "Honkai: StarRail 4.8.0 Preload (Global)",
+        "version": "4.8.0",
+        "download_mode": "DOWNLOAD_MODE_CHUNK",
+        "game_hash": "",
+        "index_file": "",
+        "res_list_url": "https://autopatchos.starrails.com/client/sophon/chunks/cxi9x2wxybk0/20261211/4.8.0/YDPwEaoFeN1r",
+        "diff_list_url": {
+          "game": "https://autopatchos.starrails.com/client/sophon/diffs/cxi9x2wxybk0/20261211/4.8.0/uMTEtRmNtdf2/10049",
+          "en_us": "https://autopatchos.starrails.com/client/sophon/diffs/cxi9x2wxybk0/20261211/4.8.0/uMTEtRmNtdf2/10051",
+          "zh_cn": "https://autopatchos.starrails.com/client/sophon/diffs/cxi9x2wxybk0/20261211/4.8.0/uMTEtRmNtdf2/10050",
+          "ja_jp": "https://autopatchos.starrails.com/client/sophon/diffs/cxi9x2wxybk0/20261211/4.8.0/uMTEtRmNtdf2/10052",
+          "ko_kr": "https://autopatchos.starrails.com/client/sophon/diffs/cxi9x2wxybk0/20261211/4.8.0/uMTEtRmNtdf2/10053"
+        }
+      },
+      "game": {
+        "full": [
+          {
+            "file_url": "https://autopatchos.starrails.com/client/sophon/manifests/cxi9x2wxybk0/20261211/4.8.0/YDPwEaoFeN1r/manifest_eb758ae7d828cb30_c8c6f4e5c58c2fb5135fac24c535a4ca",
+            "compressed_size": "103603494900",
+            "decompressed_size": "106181937627",
+            "file_hash": "c8c6f4e5c58c2fb5135fac24c535a4ca",
+            "file_path": "https://autopatchos.starrails.com/client/sophon/chunks/cxi9x2wxybk0/20261211/4.8.0/YDPwEaoFeN1r",
+            "region_code": ""
+          }
+        ],
+        "diff": [
+          {
+            "file_url": "https://autopatchos.starrails.com/client/sophon/manifests/cxi9x2wxybk0/20261211/4.8.0/uMTEtRmNtdf2/manifest_8f714fdf3ef57906_6db7b959eec6a7f6a8a377843d1e947b",
+            "compressed_size": "4303160228",
+            "decompressed_size": "4303160228",
+            "file_hash": "6db7b959eec6a7f6a8a377843d1e947b",
+            "file_path": "https://autopatchos.starrails.com/client/sophon/diffs/cxi9x2wxybk0/20261211/4.8.0/uMTEtRmNtdf2/10049",
+            "diff_type": "ldiff",
+            "original_version": "4.7.0",
+            "delete_files": []
+          }
+        ]
+      },
+      "audio": {
+        "full": [
+          {
+            "file_url": "https://autopatchos.starrails.com/client/sophon/manifests/cxi9x2wxybk0/20261211/4.8.0/YDPwEaoFeN1r/manifest_d9e015ff7edcdd86_611b22cff256592b2c4206d39d16a10d",
+            "compressed_size": "15632048945",
+            "decompressed_size": "15724481953",
+            "file_hash": "611b22cff256592b2c4206d39d16a10d",
+            "file_path": "https://autopatchos.starrails.com/client/sophon/chunks/cxi9x2wxybk0/20261211/4.8.0/YDPwEaoFeN1r",
+            "language": "en-us",
+            "region_code": ""
+          },
+          {
+            "file_url": "https://autopatchos.starrails.com/client/sophon/manifests/cxi9x2wxybk0/20261211/4.8.0/YDPwEaoFeN1r/manifest_8f3663b4d5079e52_bab92492677e569b02b055697b70127b",
+            "compressed_size": "12843134324",
+            "decompressed_size": "12862620320",
+            "file_hash": "bab92492677e569b02b055697b70127b",
+            "file_path": "https://autopatchos.starrails.com/client/sophon/chunks/cxi9x2wxybk0/20261211/4.8.0/YDPwEaoFeN1r",
+            "language": "zh-cn",
+            "region_code": ""
+          },
+          {
+            "file_url": "https://autopatchos.starrails.com/client/sophon/manifests/cxi9x2wxybk0/20261211/4.8.0/YDPwEaoFeN1r/manifest_101eedcb355f8961_b2a34cafe5e31205d1c25f1f46787988",
+            "compressed_size": "12803183128",
+            "decompressed_size": "13042486628",
+            "file_hash": "b2a34cafe5e31205d1c25f1f46787988",
+            "file_path": "https://autopatchos.starrails.com/client/sophon/chunks/cxi9x2wxybk0/20261211/4.8.0/YDPwEaoFeN1r",
+            "language": "ko-kr",
+            "region_code": ""
+          },
+          {
+            "file_url": "https://autopatchos.starrails.com/client/sophon/manifests/cxi9x2wxybk0/20261211/4.8.0/YDPwEaoFeN1r/manifest_239bd781a34f6047_aa0238e245201ac7a8d1031ac120168b",
+            "compressed_size": "15929142163",
+            "decompressed_size": "16132536908",
+            "file_hash": "aa0238e245201ac7a8d1031ac120168b",
+            "file_path": "https://autopatchos.starrails.com/client/sophon/chunks/cxi9x2wxybk0/20261211/4.8.0/YDPwEaoFeN1r",
+            "language": "ja-jp",
+            "region_code": ""
+          }
+        ],
+        "diff": [
+          {
+            "file_url": "https://autopatchos.starrails.com/client/sophon/manifests/cxi9x2wxybk0/20261211/4.8.0/uMTEtRmNtdf2/manifest_83122c15af4d597a_38931b9a6b22922cd2680443479c52b4",
+            "compressed_size": "306400994",
+            "decompressed_size": "306400994",
+            "file_hash": "38931b9a6b22922cd2680443479c52b4",
+            "file_path": "https://autopatchos.starrails.com/client/sophon/diffs/cxi9x2wxybk0/20261211/4.8.0/uMTEtRmNtdf2/10051",
+            "diff_type": "ldiff",
+            "original_version": "4.7.0",
+            "language": "en-us"
+          },
+          {
+            "file_url": "https://autopatchos.starrails.com/client/sophon/manifests/cxi9x2wxybk0/20261211/4.8.0/uMTEtRmNtdf2/manifest_09a95af68e4c69d9_8365b3cc1579fdd71c2a24f0ef1d5add",
+            "compressed_size": "227141133",
+            "decompressed_size": "227141133",
+            "file_hash": "8365b3cc1579fdd71c2a24f0ef1d5add",
+            "file_path": "https://autopatchos.starrails.com/client/sophon/diffs/cxi9x2wxybk0/20261211/4.8.0/uMTEtRmNtdf2/10050",
+            "diff_type": "ldiff",
+            "original_version": "4.7.0",
+            "language": "zh-cn"
+          },
+          {
+            "file_url": "https://autopatchos.starrails.com/client/sophon/manifests/cxi9x2wxybk0/20261211/4.8.0/uMTEtRmNtdf2/manifest_76e410b94102f2ec_165fbdedb9815106f70a199c4583ca0d",
+            "compressed_size": "239902753",
+            "decompressed_size": "239902753",
+            "file_hash": "165fbdedb9815106f70a199c4583ca0d",
+            "file_path": "https://autopatchos.starrails.com/client/sophon/diffs/cxi9x2wxybk0/20261211/4.8.0/uMTEtRmNtdf2/10053",
+            "diff_type": "ldiff",
+            "original_version": "4.7.0",
+            "language": "ko-kr"
+          },
+          {
+            "file_url": "https://autopatchos.starrails.com/client/sophon/manifests/cxi9x2wxybk0/20261211/4.8.0/uMTEtRmNtdf2/manifest_b6e5a3d641168f01_c4500031eb4efa5e42c8f657c846cc1c",
+            "compressed_size": "294086358",
+            "decompressed_size": "294086358",
+            "file_hash": "c4500031eb4efa5e42c8f657c846cc1c",
+            "file_path": "https://autopatchos.starrails.com/client/sophon/diffs/cxi9x2wxybk0/20261211/4.8.0/uMTEtRmNtdf2/10052",
+            "diff_type": "ldiff",
+            "original_version": "4.7.0",
+            "language": "ja-jp"
+          }
+        ]
+      }
+    }
   }
 }
