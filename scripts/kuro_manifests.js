@@ -19,7 +19,7 @@ let wuwahosts = ["pc.crashsight.wetest.net", "sentry.aki.kuro.com"];
 let wuwapath = `${__dirname}/generated/wuwa_global.json`;
 let wuwafps = ["72", "90", "120"];
 let wuwacompat = ["noopwr", "noxalia"];
-let wuwaminrunners = ["11.0-20260601-proton-cachyos", "10.34-proton-ge", "10.0-37-proton-em", "10.0-20260420-proton-twintail"];
+let wuwaminrunners = ["11.0-20260601-proton-cachyos", "10.34-proton-ge", "10.0-37-proton-em", "11.0-20261222-proton-twintail"];
 let wuwatricks = ["vcrun2022", "corefonts", "d3dcompiler_47"];
 let wuwagraphicsapi = [{value: "-dx11 -krqlv=hd", name: "DirectX 11"}, {value: "-dx12 -krqlv=hd", name: "DirectX 12"}];
 let wuwapacks = ["common", "hd"];
@@ -178,8 +178,8 @@ async function generateManifest(biz) {
                         proton_compat_config: wuwacompat,
                         override_runner: {
                             linux: {
-                                enabled: false,
-                                runner_version: ""
+                                enabled: true,
+                                runner_version: "11.0-20261222-proton-twintail"
                             },
                             macos: {
                                 enabled: false,
