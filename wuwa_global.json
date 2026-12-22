@@ -2,8 +2,636 @@
   "version": 1,
   "display_name": "WutheringWaves (Global)",
   "biz": "wuwa_global",
-  "latest_version": "3.8.0",
+  "latest_version": "4.0.0",
   "game_versions": [
+    {
+      "metadata": {
+        "versioned_name": "WutheringWaves 4.0.0 (Global)",
+        "version": "4.0.0",
+        "download_mode": "DOWNLOAD_MODE_RAW",
+        "game_hash": "",
+        "index_file": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/indexFile.json",
+        "res_list_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip",
+        "diff_list_url": {
+          "game": "",
+          "en_us": "",
+          "zh_cn": "",
+          "ja_jp": "",
+          "ko_kr": ""
+        }
+      },
+      "assets": {
+        "game_icon": "https://cdn2.steamgriddb.com/icon_thumb/9d435d2e017f7a7384f4e1c6a6f2d169.png",
+        "game_background": "https://hw-pcdownload-qcloud.aki-game.net/launcher/game/50009/G153/google/assets/background/20261218/624ff87c4a9244b4a61c444a5d884fc7.webp",
+        "game_live_background": "https://hw-pcdownload-qcloud.aki-game.net/launcher/game/50009/G153/google/assets/background/20261218/21ebf09e76a4456ea3eb196486157b51.mp4"
+      },
+      "game": {
+        "full": [
+          {
+            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/indexFile.json",
+            "compressed_size": "47733710921",
+            "decompressed_size": "47733710921",
+            "file_hash": "88d7503708e700ef6d06537437075235",
+            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip",
+            "region_code": ""
+          },
+          {
+            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/hd/indexFile.json",
+            "compressed_size": "53761256655",
+            "decompressed_size": "53761256655",
+            "file_hash": "01a630609bc0bd84ef8dcc11887f37cc",
+            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip",
+            "region_code": ""
+          }
+        ],
+        "diff": [
+          {
+            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/0.0.1/indexFile.json",
+            "compressed_size": "47099731804",
+            "decompressed_size": "47099731804",
+            "file_hash": "c687fb77c77179c46fad24d46d408f7f",
+            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
+            "diff_type": "krdiff",
+            "original_version": "0.0.1",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/3.5.0/indexFile.json",
+            "compressed_size": "47153878036",
+            "decompressed_size": "47153878036",
+            "file_hash": "dfbb708be73a8ab06389afa3ab003e08",
+            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
+            "diff_type": "krdiff",
+            "original_version": "3.5.0",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/3.3.2/indexFile.json",
+            "compressed_size": "47356857570",
+            "decompressed_size": "47356857570",
+            "file_hash": "a618ca653a5b5a5ef546c01195b318fa",
+            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
+            "diff_type": "krdiff",
+            "original_version": "3.3.2",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/3.1.4/indexFile.json",
+            "compressed_size": "47372222185",
+            "decompressed_size": "47372222185",
+            "file_hash": "1e1eda2731f35a50e33ed095c9060102",
+            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
+            "diff_type": "krdiff",
+            "original_version": "3.1.4",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/3.7.0/indexFile.json",
+            "compressed_size": "20117800141",
+            "decompressed_size": "42003890738",
+            "file_hash": "aeabc0f9411d7fb67d610d0e1743a1c1",
+            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/3.7.0/resources",
+            "diff_type": "krdiff",
+            "original_version": "3.7.0",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/3.5.2/indexFile.json",
+            "compressed_size": "47153878036",
+            "decompressed_size": "47153878036",
+            "file_hash": "dfbb708be73a8ab06389afa3ab003e08",
+            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
+            "diff_type": "krdiff",
+            "original_version": "3.5.2",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/3.7.1/indexFile.json",
+            "compressed_size": "20117738550",
+            "decompressed_size": "42003890738",
+            "file_hash": "d5422ce2469b872a2415e0ef7252d491",
+            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/3.7.1/resources",
+            "diff_type": "krdiff",
+            "original_version": "3.7.1",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/3.5.3/indexFile.json",
+            "compressed_size": "47153878036",
+            "decompressed_size": "47153878036",
+            "file_hash": "dfbb708be73a8ab06389afa3ab003e08",
+            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
+            "diff_type": "krdiff",
+            "original_version": "3.5.3",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/3.1.0/indexFile.json",
+            "compressed_size": "47372222185",
+            "decompressed_size": "47372222185",
+            "file_hash": "8cc1cb09df8739f35cfe497ddb74a820",
+            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
+            "diff_type": "krdiff",
+            "original_version": "3.1.0",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/3.3.0/indexFile.json",
+            "compressed_size": "47356932057",
+            "decompressed_size": "47356932057",
+            "file_hash": "7d7404b70be1aa029f4000a53e1e20df",
+            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
+            "diff_type": "krdiff",
+            "original_version": "3.3.0",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/3.1.2/indexFile.json",
+            "compressed_size": "47372222185",
+            "decompressed_size": "47372222185",
+            "file_hash": "8cc1cb09df8739f35cfe497ddb74a820",
+            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
+            "diff_type": "krdiff",
+            "original_version": "3.1.2",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/2.1.0/indexFile.json",
+            "compressed_size": "47619177813",
+            "decompressed_size": "47619177813",
+            "file_hash": "4e49a7bc06fedb15c68195c27bf2923f",
+            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
+            "diff_type": "krdiff",
+            "original_version": "2.1.0",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/2.5.1/indexFile.json",
+            "compressed_size": "47619133963",
+            "decompressed_size": "47619133963",
+            "file_hash": "3d2618c90c97386e06297ebd207a8aec",
+            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
+            "diff_type": "krdiff",
+            "original_version": "2.5.1",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/2.7.0/indexFile.json",
+            "compressed_size": "47607764067",
+            "decompressed_size": "47607764067",
+            "file_hash": "00ee57d1d3dc53b37a75316f79412dbe",
+            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
+            "diff_type": "krdiff",
+            "original_version": "2.7.0",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/2.3.1/indexFile.json",
+            "compressed_size": "47619134077",
+            "decompressed_size": "47619134077",
+            "file_hash": "b7033d3f675ffa3590ab03ee3f2d6005",
+            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
+            "diff_type": "krdiff",
+            "original_version": "2.3.1",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/2.5.0/indexFile.json",
+            "compressed_size": "47619133963",
+            "decompressed_size": "47619133963",
+            "file_hash": "3d2618c90c97386e06297ebd207a8aec",
+            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
+            "diff_type": "krdiff",
+            "original_version": "2.5.0",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/2.1.1/indexFile.json",
+            "compressed_size": "47619177813",
+            "decompressed_size": "47619177813",
+            "file_hash": "4e49a7bc06fedb15c68195c27bf2923f",
+            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
+            "diff_type": "krdiff",
+            "original_version": "2.1.1",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/2.3.0/indexFile.json",
+            "compressed_size": "47619134077",
+            "decompressed_size": "47619134077",
+            "file_hash": "b7033d3f675ffa3590ab03ee3f2d6005",
+            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
+            "diff_type": "krdiff",
+            "original_version": "2.3.0",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/1.3.0/indexFile.json",
+            "compressed_size": "47619178797",
+            "decompressed_size": "47619178797",
+            "file_hash": "7cb16b6af73a19c819ac1e8a28678166",
+            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
+            "diff_type": "krdiff",
+            "original_version": "1.3.0",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/1.1.0/indexFile.json",
+            "compressed_size": "47633092689",
+            "decompressed_size": "47633092689",
+            "file_hash": "36b531a97213ff2f53493dd2c7cc2ab8",
+            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
+            "diff_type": "krdiff",
+            "original_version": "1.1.0",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/3.0.0/indexFile.json",
+            "compressed_size": "47372224225",
+            "decompressed_size": "47372224225",
+            "file_hash": "00e7949a614bb8759d9f023672331b0c",
+            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
+            "diff_type": "krdiff",
+            "original_version": "3.0.0",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/3.4.1/indexFile.json",
+            "compressed_size": "47270160333",
+            "decompressed_size": "47270160333",
+            "file_hash": "21610f8ae97792b608cb3637c2dada78",
+            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
+            "diff_type": "krdiff",
+            "original_version": "3.4.1",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/3.6.0/indexFile.json",
+            "compressed_size": "47099731804",
+            "decompressed_size": "47099731804",
+            "file_hash": "75db7f44b32fea8fcb552a49fcffff8b",
+            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
+            "diff_type": "krdiff",
+            "original_version": "3.6.0",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/3.6.1/indexFile.json",
+            "compressed_size": "47099731804",
+            "decompressed_size": "47099731804",
+            "file_hash": "75db7f44b32fea8fcb552a49fcffff8b",
+            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
+            "diff_type": "krdiff",
+            "original_version": "3.6.1",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/3.8.0/indexFile.json",
+            "compressed_size": "17042878394",
+            "decompressed_size": "44001658405",
+            "file_hash": "85c2cd571b0039b6ff29564371db0e20",
+            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/3.8.0/resources",
+            "diff_type": "krdiff",
+            "original_version": "3.8.0",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/3.0.1/indexFile.json",
+            "compressed_size": "47372224225",
+            "decompressed_size": "47372224225",
+            "file_hash": "00e7949a614bb8759d9f023672331b0c",
+            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
+            "diff_type": "krdiff",
+            "original_version": "3.0.1",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/3.2.0/indexFile.json",
+            "compressed_size": "47362468481",
+            "decompressed_size": "47362468481",
+            "file_hash": "6054f1acb00f7df2f8d7beef900ceb83",
+            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
+            "diff_type": "krdiff",
+            "original_version": "3.2.0",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/3.0.2/indexFile.json",
+            "compressed_size": "47372224225",
+            "decompressed_size": "47372224225",
+            "file_hash": "00e7949a614bb8759d9f023672331b0c",
+            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
+            "diff_type": "krdiff",
+            "original_version": "3.0.2",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/3.2.1/indexFile.json",
+            "compressed_size": "47362468481",
+            "decompressed_size": "47362468481",
+            "file_hash": "6054f1acb00f7df2f8d7beef900ceb83",
+            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
+            "diff_type": "krdiff",
+            "original_version": "3.2.1",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/3.0.3/indexFile.json",
+            "compressed_size": "47372224225",
+            "decompressed_size": "47372224225",
+            "file_hash": "00e7949a614bb8759d9f023672331b0c",
+            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
+            "diff_type": "krdiff",
+            "original_version": "3.0.3",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/3.4.0/indexFile.json",
+            "compressed_size": "47270185700",
+            "decompressed_size": "47270185700",
+            "file_hash": "aa19011ca3736c431e9f90a09de9eed2",
+            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
+            "diff_type": "krdiff",
+            "original_version": "3.4.0",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/3.2.2/indexFile.json",
+            "compressed_size": "47362468481",
+            "decompressed_size": "47362468481",
+            "file_hash": "6054f1acb00f7df2f8d7beef900ceb83",
+            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
+            "diff_type": "krdiff",
+            "original_version": "3.2.2",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/2.0.0/indexFile.json",
+            "compressed_size": "47619177836",
+            "decompressed_size": "47619177836",
+            "file_hash": "23f9952903ec40d3f56a5956c2ad74ff",
+            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
+            "diff_type": "krdiff",
+            "original_version": "2.0.0",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/2.0.1/indexFile.json",
+            "compressed_size": "47619177836",
+            "decompressed_size": "47619177836",
+            "file_hash": "23f9952903ec40d3f56a5956c2ad74ff",
+            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
+            "diff_type": "krdiff",
+            "original_version": "2.0.1",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/3.7.2/indexFile.json",
+            "compressed_size": "19844690904",
+            "decompressed_size": "42169153090",
+            "file_hash": "e9f0660092d3a47d6aee7bd5797e85df",
+            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/3.7.2/resources",
+            "diff_type": "krdiff",
+            "original_version": "3.7.2",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/2.8.0/indexFile.json",
+            "compressed_size": "47601088403",
+            "decompressed_size": "47601088403",
+            "file_hash": "183f0d17c0213ebcdf695eb261b6254d",
+            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
+            "diff_type": "krdiff",
+            "original_version": "2.8.0",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/2.6.2/indexFile.json",
+            "compressed_size": "47607764067",
+            "decompressed_size": "47607764067",
+            "file_hash": "8f7f216f2637aaeb1cf494e6519749a3",
+            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
+            "diff_type": "krdiff",
+            "original_version": "2.6.2",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/2.8.1/indexFile.json",
+            "compressed_size": "47372395561",
+            "decompressed_size": "47372395561",
+            "file_hash": "2511b69908111552129b693aa37c2119",
+            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
+            "diff_type": "krdiff",
+            "original_version": "2.8.1",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/2.6.0/indexFile.json",
+            "compressed_size": "47619133963",
+            "decompressed_size": "47619133963",
+            "file_hash": "3c3991e154c7325f67303098f89222e0",
+            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
+            "diff_type": "krdiff",
+            "original_version": "2.6.0",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/2.4.2/indexFile.json",
+            "compressed_size": "47619133963",
+            "decompressed_size": "47619133963",
+            "file_hash": "5a7474e648ee5c3f02b70313f7a26184",
+            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
+            "diff_type": "krdiff",
+            "original_version": "2.4.2",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/2.6.1/indexFile.json",
+            "compressed_size": "47607764067",
+            "decompressed_size": "47607764067",
+            "file_hash": "8f7f216f2637aaeb1cf494e6519749a3",
+            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
+            "diff_type": "krdiff",
+            "original_version": "2.6.1",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/2.4.3/indexFile.json",
+            "compressed_size": "47619133963",
+            "decompressed_size": "47619133963",
+            "file_hash": "5a7474e648ee5c3f02b70313f7a26184",
+            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
+            "diff_type": "krdiff",
+            "original_version": "2.4.3",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/2.4.0/indexFile.json",
+            "compressed_size": "47619133963",
+            "decompressed_size": "47619133963",
+            "file_hash": "5a7474e648ee5c3f02b70313f7a26184",
+            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
+            "diff_type": "krdiff",
+            "original_version": "2.4.0",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/2.4.1/indexFile.json",
+            "compressed_size": "47619133963",
+            "decompressed_size": "47619133963",
+            "file_hash": "5a7474e648ee5c3f02b70313f7a26184",
+            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
+            "diff_type": "krdiff",
+            "original_version": "2.4.1",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/2.2.0/indexFile.json",
+            "compressed_size": "47619177813",
+            "decompressed_size": "47619177813",
+            "file_hash": "7e35eb8827ee32d852553606d4e3fd85",
+            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
+            "diff_type": "krdiff",
+            "original_version": "2.2.0",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/2.0.2/indexFile.json",
+            "compressed_size": "47619177836",
+            "decompressed_size": "47619177836",
+            "file_hash": "23f9952903ec40d3f56a5956c2ad74ff",
+            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
+            "diff_type": "krdiff",
+            "original_version": "2.0.2",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/2.2.1/indexFile.json",
+            "compressed_size": "47619134077",
+            "decompressed_size": "47619134077",
+            "file_hash": "a54e9e9f0f055c6243d8499de639529f",
+            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
+            "diff_type": "krdiff",
+            "original_version": "2.2.1",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/1.4.0/indexFile.json",
+            "compressed_size": "47619177836",
+            "decompressed_size": "47619177836",
+            "file_hash": "72fc664d0b035c6fc15c8d94c1394d0c",
+            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
+            "diff_type": "krdiff",
+            "original_version": "1.4.0",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/1.4.1/indexFile.json",
+            "compressed_size": "47619177836",
+            "decompressed_size": "47619177836",
+            "file_hash": "72fc664d0b035c6fc15c8d94c1394d0c",
+            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
+            "diff_type": "krdiff",
+            "original_version": "1.4.1",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/1.4.2/indexFile.json",
+            "compressed_size": "47619177836",
+            "decompressed_size": "47619177836",
+            "file_hash": "72fc664d0b035c6fc15c8d94c1394d0c",
+            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
+            "diff_type": "krdiff",
+            "original_version": "1.4.2",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/1.0.0/indexFile.json",
+            "compressed_size": "47635314697",
+            "decompressed_size": "47635314697",
+            "file_hash": "ec388114e5f6b0ee7a2ad0a4765056a0",
+            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
+            "diff_type": "krdiff",
+            "original_version": "1.0.0",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/1.2.0/indexFile.json",
+            "compressed_size": "47619178797",
+            "decompressed_size": "47619178797",
+            "file_hash": "34c4313ef63676d2dfd31d4fc9c090ec",
+            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
+            "diff_type": "krdiff",
+            "original_version": "1.2.0",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/1.0.2/indexFile.json",
+            "compressed_size": "47635314697",
+            "decompressed_size": "47635314697",
+            "file_hash": "ec388114e5f6b0ee7a2ad0a4765056a0",
+            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
+            "diff_type": "krdiff",
+            "original_version": "1.0.2",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/hd/3.7.2/indexFile.json",
+            "compressed_size": "16724944830",
+            "decompressed_size": "48839308008",
+            "file_hash": "96c1005a05f5065ff18ac77129bad195",
+            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/hd/3.7.2/resources",
+            "diff_type": "krdiff",
+            "original_version": "3.7.2",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/hd/3.7.0/indexFile.json",
+            "compressed_size": "16724944830",
+            "decompressed_size": "48839308008",
+            "file_hash": "b70ab3ec4040db5d237f35455f631f14",
+            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/hd/3.7.0/resources",
+            "diff_type": "krdiff",
+            "original_version": "3.7.0",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/hd/3.8.0/indexFile.json",
+            "compressed_size": "15531204711",
+            "decompressed_size": "48839308008",
+            "file_hash": "c2d022fa66e5ad0d2c89555d95da4f38",
+            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/hd/3.8.0/resources",
+            "diff_type": "krdiff",
+            "original_version": "3.8.0",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/hd/3.7.1/indexFile.json",
+            "compressed_size": "16724944830",
+            "decompressed_size": "48839308008",
+            "file_hash": "f46c556445df8e3f0c2437a2d39db09e",
+            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/hd/3.7.1/resources",
+            "diff_type": "krdiff",
+            "original_version": "3.7.1",
+            "delete_files": []
+          },
+          {
+            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/hd/0.0.1/indexFile.json",
+            "compressed_size": "53761256655",
+            "decompressed_size": "53761256655",
+            "file_hash": "3d0ddedd4209e0819acf87deec20bee6",
+            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
+            "diff_type": "krdiff",
+            "original_version": "0.0.1",
+            "delete_files": []
+          }
+        ]
+      },
+      "audio": {
+        "full": [],
+        "diff": []
+      }
+    },
     {
       "metadata": {
         "versioned_name": "WutheringWaves 3.8.0 (Global)",
@@ -13272,8 +13900,8 @@
   },
   "assets": {
     "game_icon": "https://cdn2.steamgriddb.com/icon_thumb/9d435d2e017f7a7384f4e1c6a6f2d169.png",
-    "game_background": "https://hw-pcdownload-qcloud.aki-game.net/launcher/game/50019/G153/steam/assets/background/20261106/bbaf7234687942a09b65cd69a2667ce6.webp",
-    "game_live_background": "https://hw-pcdownload-qcloud.aki-game.net/launcher/game/50019/G153/steam/assets/background/20261106/ff0934ed0155490ebee95201b758e07a.mp4"
+    "game_background": "https://hw-pcdownload-qcloud.aki-game.net/launcher/game/50009/G153/google/assets/background/20261218/624ff87c4a9244b4a61c444a5d884fc7.webp",
+    "game_live_background": "https://hw-pcdownload-qcloud.aki-game.net/launcher/game/50009/G153/google/assets/background/20261218/21ebf09e76a4456ea3eb196486157b51.mp4"
   },
   "telemetry_hosts": [
     "pc.crashsight.wetest.net",
@@ -13342,628 +13970,6 @@
       "steam_appid_txt": "Client/Binaries/Win64/steam_appid.txt",
       "steam_api_dll": "Client/Binaries/Win64/steam_api64.dll"
     },
-    "preload": {
-      "metadata": {
-        "versioned_name": "WutheringWaves 4.0.0 Preload (Global)",
-        "version": "4.0.0",
-        "download_mode": "DOWNLOAD_MODE_RAW",
-        "game_hash": "",
-        "index_file": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/indexFile.json",
-        "res_list_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip",
-        "diff_list_url": {
-          "game": "",
-          "en_us": "",
-          "zh_cn": "",
-          "ja_jp": "",
-          "ko_kr": ""
-        }
-      },
-      "game": {
-        "full": [
-          {
-            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/indexFile.json",
-            "compressed_size": "47733710921",
-            "decompressed_size": "47733710921",
-            "file_hash": "88d7503708e700ef6d06537437075235",
-            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip",
-            "region_code": ""
-          },
-          {
-            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/hd/indexFile.json",
-            "compressed_size": "53761256655",
-            "decompressed_size": "53761256655",
-            "file_hash": "01a630609bc0bd84ef8dcc11887f37cc",
-            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip",
-            "region_code": ""
-          }
-        ],
-        "diff": [
-          {
-            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/0.0.1/indexFile.json",
-            "compressed_size": "47099731804",
-            "decompressed_size": "47099731804",
-            "file_hash": "c687fb77c77179c46fad24d46d408f7f",
-            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
-            "diff_type": "krdiff",
-            "original_version": "0.0.1",
-            "delete_files": []
-          },
-          {
-            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/3.5.0/indexFile.json",
-            "compressed_size": "47153878036",
-            "decompressed_size": "47153878036",
-            "file_hash": "dfbb708be73a8ab06389afa3ab003e08",
-            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
-            "diff_type": "krdiff",
-            "original_version": "3.5.0",
-            "delete_files": []
-          },
-          {
-            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/3.3.2/indexFile.json",
-            "compressed_size": "47356857570",
-            "decompressed_size": "47356857570",
-            "file_hash": "a618ca653a5b5a5ef546c01195b318fa",
-            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
-            "diff_type": "krdiff",
-            "original_version": "3.3.2",
-            "delete_files": []
-          },
-          {
-            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/3.1.4/indexFile.json",
-            "compressed_size": "47372222185",
-            "decompressed_size": "47372222185",
-            "file_hash": "1e1eda2731f35a50e33ed095c9060102",
-            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
-            "diff_type": "krdiff",
-            "original_version": "3.1.4",
-            "delete_files": []
-          },
-          {
-            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/3.7.0/indexFile.json",
-            "compressed_size": "20117800141",
-            "decompressed_size": "42003890738",
-            "file_hash": "aeabc0f9411d7fb67d610d0e1743a1c1",
-            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/3.7.0/resources",
-            "diff_type": "krdiff",
-            "original_version": "3.7.0",
-            "delete_files": []
-          },
-          {
-            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/3.5.2/indexFile.json",
-            "compressed_size": "47153878036",
-            "decompressed_size": "47153878036",
-            "file_hash": "dfbb708be73a8ab06389afa3ab003e08",
-            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
-            "diff_type": "krdiff",
-            "original_version": "3.5.2",
-            "delete_files": []
-          },
-          {
-            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/3.7.1/indexFile.json",
-            "compressed_size": "20117738550",
-            "decompressed_size": "42003890738",
-            "file_hash": "d5422ce2469b872a2415e0ef7252d491",
-            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/3.7.1/resources",
-            "diff_type": "krdiff",
-            "original_version": "3.7.1",
-            "delete_files": []
-          },
-          {
-            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/3.5.3/indexFile.json",
-            "compressed_size": "47153878036",
-            "decompressed_size": "47153878036",
-            "file_hash": "dfbb708be73a8ab06389afa3ab003e08",
-            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
-            "diff_type": "krdiff",
-            "original_version": "3.5.3",
-            "delete_files": []
-          },
-          {
-            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/3.1.0/indexFile.json",
-            "compressed_size": "47372222185",
-            "decompressed_size": "47372222185",
-            "file_hash": "8cc1cb09df8739f35cfe497ddb74a820",
-            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
-            "diff_type": "krdiff",
-            "original_version": "3.1.0",
-            "delete_files": []
-          },
-          {
-            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/3.3.0/indexFile.json",
-            "compressed_size": "47356932057",
-            "decompressed_size": "47356932057",
-            "file_hash": "7d7404b70be1aa029f4000a53e1e20df",
-            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
-            "diff_type": "krdiff",
-            "original_version": "3.3.0",
-            "delete_files": []
-          },
-          {
-            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/3.1.2/indexFile.json",
-            "compressed_size": "47372222185",
-            "decompressed_size": "47372222185",
-            "file_hash": "8cc1cb09df8739f35cfe497ddb74a820",
-            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
-            "diff_type": "krdiff",
-            "original_version": "3.1.2",
-            "delete_files": []
-          },
-          {
-            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/2.1.0/indexFile.json",
-            "compressed_size": "47619177813",
-            "decompressed_size": "47619177813",
-            "file_hash": "4e49a7bc06fedb15c68195c27bf2923f",
-            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
-            "diff_type": "krdiff",
-            "original_version": "2.1.0",
-            "delete_files": []
-          },
-          {
-            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/2.5.1/indexFile.json",
-            "compressed_size": "47619133963",
-            "decompressed_size": "47619133963",
-            "file_hash": "3d2618c90c97386e06297ebd207a8aec",
-            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
-            "diff_type": "krdiff",
-            "original_version": "2.5.1",
-            "delete_files": []
-          },
-          {
-            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/2.7.0/indexFile.json",
-            "compressed_size": "47607764067",
-            "decompressed_size": "47607764067",
-            "file_hash": "00ee57d1d3dc53b37a75316f79412dbe",
-            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
-            "diff_type": "krdiff",
-            "original_version": "2.7.0",
-            "delete_files": []
-          },
-          {
-            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/2.3.1/indexFile.json",
-            "compressed_size": "47619134077",
-            "decompressed_size": "47619134077",
-            "file_hash": "b7033d3f675ffa3590ab03ee3f2d6005",
-            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
-            "diff_type": "krdiff",
-            "original_version": "2.3.1",
-            "delete_files": []
-          },
-          {
-            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/2.5.0/indexFile.json",
-            "compressed_size": "47619133963",
-            "decompressed_size": "47619133963",
-            "file_hash": "3d2618c90c97386e06297ebd207a8aec",
-            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
-            "diff_type": "krdiff",
-            "original_version": "2.5.0",
-            "delete_files": []
-          },
-          {
-            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/2.1.1/indexFile.json",
-            "compressed_size": "47619177813",
-            "decompressed_size": "47619177813",
-            "file_hash": "4e49a7bc06fedb15c68195c27bf2923f",
-            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
-            "diff_type": "krdiff",
-            "original_version": "2.1.1",
-            "delete_files": []
-          },
-          {
-            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/2.3.0/indexFile.json",
-            "compressed_size": "47619134077",
-            "decompressed_size": "47619134077",
-            "file_hash": "b7033d3f675ffa3590ab03ee3f2d6005",
-            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
-            "diff_type": "krdiff",
-            "original_version": "2.3.0",
-            "delete_files": []
-          },
-          {
-            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/1.3.0/indexFile.json",
-            "compressed_size": "47619178797",
-            "decompressed_size": "47619178797",
-            "file_hash": "7cb16b6af73a19c819ac1e8a28678166",
-            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
-            "diff_type": "krdiff",
-            "original_version": "1.3.0",
-            "delete_files": []
-          },
-          {
-            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/1.1.0/indexFile.json",
-            "compressed_size": "47633092689",
-            "decompressed_size": "47633092689",
-            "file_hash": "36b531a97213ff2f53493dd2c7cc2ab8",
-            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
-            "diff_type": "krdiff",
-            "original_version": "1.1.0",
-            "delete_files": []
-          },
-          {
-            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/3.0.0/indexFile.json",
-            "compressed_size": "47372224225",
-            "decompressed_size": "47372224225",
-            "file_hash": "00e7949a614bb8759d9f023672331b0c",
-            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
-            "diff_type": "krdiff",
-            "original_version": "3.0.0",
-            "delete_files": []
-          },
-          {
-            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/3.4.1/indexFile.json",
-            "compressed_size": "47270160333",
-            "decompressed_size": "47270160333",
-            "file_hash": "21610f8ae97792b608cb3637c2dada78",
-            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
-            "diff_type": "krdiff",
-            "original_version": "3.4.1",
-            "delete_files": []
-          },
-          {
-            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/3.6.0/indexFile.json",
-            "compressed_size": "47099731804",
-            "decompressed_size": "47099731804",
-            "file_hash": "75db7f44b32fea8fcb552a49fcffff8b",
-            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
-            "diff_type": "krdiff",
-            "original_version": "3.6.0",
-            "delete_files": []
-          },
-          {
-            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/3.6.1/indexFile.json",
-            "compressed_size": "47099731804",
-            "decompressed_size": "47099731804",
-            "file_hash": "75db7f44b32fea8fcb552a49fcffff8b",
-            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
-            "diff_type": "krdiff",
-            "original_version": "3.6.1",
-            "delete_files": []
-          },
-          {
-            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/3.8.0/indexFile.json",
-            "compressed_size": "17042878394",
-            "decompressed_size": "44001658405",
-            "file_hash": "85c2cd571b0039b6ff29564371db0e20",
-            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/3.8.0/resources",
-            "diff_type": "krdiff",
-            "original_version": "3.8.0",
-            "delete_files": []
-          },
-          {
-            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/3.0.1/indexFile.json",
-            "compressed_size": "47372224225",
-            "decompressed_size": "47372224225",
-            "file_hash": "00e7949a614bb8759d9f023672331b0c",
-            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
-            "diff_type": "krdiff",
-            "original_version": "3.0.1",
-            "delete_files": []
-          },
-          {
-            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/3.2.0/indexFile.json",
-            "compressed_size": "47362468481",
-            "decompressed_size": "47362468481",
-            "file_hash": "6054f1acb00f7df2f8d7beef900ceb83",
-            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
-            "diff_type": "krdiff",
-            "original_version": "3.2.0",
-            "delete_files": []
-          },
-          {
-            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/3.0.2/indexFile.json",
-            "compressed_size": "47372224225",
-            "decompressed_size": "47372224225",
-            "file_hash": "00e7949a614bb8759d9f023672331b0c",
-            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
-            "diff_type": "krdiff",
-            "original_version": "3.0.2",
-            "delete_files": []
-          },
-          {
-            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/3.2.1/indexFile.json",
-            "compressed_size": "47362468481",
-            "decompressed_size": "47362468481",
-            "file_hash": "6054f1acb00f7df2f8d7beef900ceb83",
-            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
-            "diff_type": "krdiff",
-            "original_version": "3.2.1",
-            "delete_files": []
-          },
-          {
-            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/3.0.3/indexFile.json",
-            "compressed_size": "47372224225",
-            "decompressed_size": "47372224225",
-            "file_hash": "00e7949a614bb8759d9f023672331b0c",
-            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
-            "diff_type": "krdiff",
-            "original_version": "3.0.3",
-            "delete_files": []
-          },
-          {
-            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/3.4.0/indexFile.json",
-            "compressed_size": "47270185700",
-            "decompressed_size": "47270185700",
-            "file_hash": "aa19011ca3736c431e9f90a09de9eed2",
-            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
-            "diff_type": "krdiff",
-            "original_version": "3.4.0",
-            "delete_files": []
-          },
-          {
-            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/3.2.2/indexFile.json",
-            "compressed_size": "47362468481",
-            "decompressed_size": "47362468481",
-            "file_hash": "6054f1acb00f7df2f8d7beef900ceb83",
-            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
-            "diff_type": "krdiff",
-            "original_version": "3.2.2",
-            "delete_files": []
-          },
-          {
-            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/2.0.0/indexFile.json",
-            "compressed_size": "47619177836",
-            "decompressed_size": "47619177836",
-            "file_hash": "23f9952903ec40d3f56a5956c2ad74ff",
-            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
-            "diff_type": "krdiff",
-            "original_version": "2.0.0",
-            "delete_files": []
-          },
-          {
-            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/2.0.1/indexFile.json",
-            "compressed_size": "47619177836",
-            "decompressed_size": "47619177836",
-            "file_hash": "23f9952903ec40d3f56a5956c2ad74ff",
-            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
-            "diff_type": "krdiff",
-            "original_version": "2.0.1",
-            "delete_files": []
-          },
-          {
-            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/3.7.2/indexFile.json",
-            "compressed_size": "19844690904",
-            "decompressed_size": "42169153090",
-            "file_hash": "e9f0660092d3a47d6aee7bd5797e85df",
-            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/3.7.2/resources",
-            "diff_type": "krdiff",
-            "original_version": "3.7.2",
-            "delete_files": []
-          },
-          {
-            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/2.8.0/indexFile.json",
-            "compressed_size": "47601088403",
-            "decompressed_size": "47601088403",
-            "file_hash": "183f0d17c0213ebcdf695eb261b6254d",
-            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
-            "diff_type": "krdiff",
-            "original_version": "2.8.0",
-            "delete_files": []
-          },
-          {
-            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/2.6.2/indexFile.json",
-            "compressed_size": "47607764067",
-            "decompressed_size": "47607764067",
-            "file_hash": "8f7f216f2637aaeb1cf494e6519749a3",
-            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
-            "diff_type": "krdiff",
-            "original_version": "2.6.2",
-            "delete_files": []
-          },
-          {
-            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/2.8.1/indexFile.json",
-            "compressed_size": "47372395561",
-            "decompressed_size": "47372395561",
-            "file_hash": "2511b69908111552129b693aa37c2119",
-            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
-            "diff_type": "krdiff",
-            "original_version": "2.8.1",
-            "delete_files": []
-          },
-          {
-            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/2.6.0/indexFile.json",
-            "compressed_size": "47619133963",
-            "decompressed_size": "47619133963",
-            "file_hash": "3c3991e154c7325f67303098f89222e0",
-            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
-            "diff_type": "krdiff",
-            "original_version": "2.6.0",
-            "delete_files": []
-          },
-          {
-            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/2.4.2/indexFile.json",
-            "compressed_size": "47619133963",
-            "decompressed_size": "47619133963",
-            "file_hash": "5a7474e648ee5c3f02b70313f7a26184",
-            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
-            "diff_type": "krdiff",
-            "original_version": "2.4.2",
-            "delete_files": []
-          },
-          {
-            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/2.6.1/indexFile.json",
-            "compressed_size": "47607764067",
-            "decompressed_size": "47607764067",
-            "file_hash": "8f7f216f2637aaeb1cf494e6519749a3",
-            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
-            "diff_type": "krdiff",
-            "original_version": "2.6.1",
-            "delete_files": []
-          },
-          {
-            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/2.4.3/indexFile.json",
-            "compressed_size": "47619133963",
-            "decompressed_size": "47619133963",
-            "file_hash": "5a7474e648ee5c3f02b70313f7a26184",
-            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
-            "diff_type": "krdiff",
-            "original_version": "2.4.3",
-            "delete_files": []
-          },
-          {
-            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/2.4.0/indexFile.json",
-            "compressed_size": "47619133963",
-            "decompressed_size": "47619133963",
-            "file_hash": "5a7474e648ee5c3f02b70313f7a26184",
-            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
-            "diff_type": "krdiff",
-            "original_version": "2.4.0",
-            "delete_files": []
-          },
-          {
-            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/2.4.1/indexFile.json",
-            "compressed_size": "47619133963",
-            "decompressed_size": "47619133963",
-            "file_hash": "5a7474e648ee5c3f02b70313f7a26184",
-            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
-            "diff_type": "krdiff",
-            "original_version": "2.4.1",
-            "delete_files": []
-          },
-          {
-            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/2.2.0/indexFile.json",
-            "compressed_size": "47619177813",
-            "decompressed_size": "47619177813",
-            "file_hash": "7e35eb8827ee32d852553606d4e3fd85",
-            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
-            "diff_type": "krdiff",
-            "original_version": "2.2.0",
-            "delete_files": []
-          },
-          {
-            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/2.0.2/indexFile.json",
-            "compressed_size": "47619177836",
-            "decompressed_size": "47619177836",
-            "file_hash": "23f9952903ec40d3f56a5956c2ad74ff",
-            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
-            "diff_type": "krdiff",
-            "original_version": "2.0.2",
-            "delete_files": []
-          },
-          {
-            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/2.2.1/indexFile.json",
-            "compressed_size": "47619134077",
-            "decompressed_size": "47619134077",
-            "file_hash": "a54e9e9f0f055c6243d8499de639529f",
-            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
-            "diff_type": "krdiff",
-            "original_version": "2.2.1",
-            "delete_files": []
-          },
-          {
-            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/1.4.0/indexFile.json",
-            "compressed_size": "47619177836",
-            "decompressed_size": "47619177836",
-            "file_hash": "72fc664d0b035c6fc15c8d94c1394d0c",
-            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
-            "diff_type": "krdiff",
-            "original_version": "1.4.0",
-            "delete_files": []
-          },
-          {
-            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/1.4.1/indexFile.json",
-            "compressed_size": "47619177836",
-            "decompressed_size": "47619177836",
-            "file_hash": "72fc664d0b035c6fc15c8d94c1394d0c",
-            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
-            "diff_type": "krdiff",
-            "original_version": "1.4.1",
-            "delete_files": []
-          },
-          {
-            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/1.4.2/indexFile.json",
-            "compressed_size": "47619177836",
-            "decompressed_size": "47619177836",
-            "file_hash": "72fc664d0b035c6fc15c8d94c1394d0c",
-            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
-            "diff_type": "krdiff",
-            "original_version": "1.4.2",
-            "delete_files": []
-          },
-          {
-            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/1.0.0/indexFile.json",
-            "compressed_size": "47635314697",
-            "decompressed_size": "47635314697",
-            "file_hash": "ec388114e5f6b0ee7a2ad0a4765056a0",
-            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
-            "diff_type": "krdiff",
-            "original_version": "1.0.0",
-            "delete_files": []
-          },
-          {
-            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/1.2.0/indexFile.json",
-            "compressed_size": "47619178797",
-            "decompressed_size": "47619178797",
-            "file_hash": "34c4313ef63676d2dfd31d4fc9c090ec",
-            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
-            "diff_type": "krdiff",
-            "original_version": "1.2.0",
-            "delete_files": []
-          },
-          {
-            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/1.0.2/indexFile.json",
-            "compressed_size": "47635314697",
-            "decompressed_size": "47635314697",
-            "file_hash": "ec388114e5f6b0ee7a2ad0a4765056a0",
-            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
-            "diff_type": "krdiff",
-            "original_version": "1.0.2",
-            "delete_files": []
-          },
-          {
-            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/hd/3.7.2/indexFile.json",
-            "compressed_size": "16724944830",
-            "decompressed_size": "48839308008",
-            "file_hash": "96c1005a05f5065ff18ac77129bad195",
-            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/hd/3.7.2/resources",
-            "diff_type": "krdiff",
-            "original_version": "3.7.2",
-            "delete_files": []
-          },
-          {
-            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/hd/3.7.0/indexFile.json",
-            "compressed_size": "16724944830",
-            "decompressed_size": "48839308008",
-            "file_hash": "b70ab3ec4040db5d237f35455f631f14",
-            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/hd/3.7.0/resources",
-            "diff_type": "krdiff",
-            "original_version": "3.7.0",
-            "delete_files": []
-          },
-          {
-            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/hd/3.8.0/indexFile.json",
-            "compressed_size": "15531204711",
-            "decompressed_size": "48839308008",
-            "file_hash": "c2d022fa66e5ad0d2c89555d95da4f38",
-            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/hd/3.8.0/resources",
-            "diff_type": "krdiff",
-            "original_version": "3.8.0",
-            "delete_files": []
-          },
-          {
-            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/hd/3.7.1/indexFile.json",
-            "compressed_size": "16724944830",
-            "decompressed_size": "48839308008",
-            "file_hash": "f46c556445df8e3f0c2437a2d39db09e",
-            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/hd/3.7.1/resources",
-            "diff_type": "krdiff",
-            "original_version": "3.7.1",
-            "delete_files": []
-          },
-          {
-            "file_url": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/hd/0.0.1/indexFile.json",
-            "compressed_size": "53761256655",
-            "decompressed_size": "53761256655",
-            "file_hash": "3d0ddedd4209e0819acf87deec20bee6",
-            "file_path": "https://hw-pcdownload-aws.aki-game.net/launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip/",
-            "diff_type": "krdiff",
-            "original_version": "0.0.1",
-            "delete_files": []
-          }
-        ]
-      },
-      "audio": {
-        "full": [],
-        "diff": []
-      }
-    }
+    "preload": {}
   }
 }
