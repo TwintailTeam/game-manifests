@@ -1,0 +1,111 @@
+{
+  "version": 1,
+  "display_name": "Silver Palace (Global)",
+  "biz": "silverpalace_global",
+  "latest_version": "1.0.1.0",
+  "game_versions": [
+    {
+      "metadata": {
+        "versioned_name": "Silver Palace 1.0.1.0 (Global)",
+        "version": "1.0.1.0",
+        "download_mode": "DOWNLOAD_MODE_RAW",
+        "game_hash": "",
+        "index_file": "https://sppkgprod.silverpalacegame.com/glb_release/Win64/Release/1.0.1.0/20261212-231229-972/files/zip_manifest_61_encrypt.json",
+        "res_list_url": "https://sppkgprod.silverpalacegame.com",
+        "diff_list_url": {
+          "game": "",
+          "en_us": "",
+          "zh_cn": "",
+          "ja_jp": "",
+          "ko_kr": ""
+        }
+      },
+      "assets": {
+        "game_icon": "https://silverpalace.elementagames.com/favicon.ico",
+        "game_background": "https://s.elementagames.com/uploads/file/20261212/6fae7887ce80e3f953580af4b50520c5.jpg",
+        "game_live_background": ""
+      },
+      "game": {
+        "full": [
+          {
+            "file_url": "https://sppkgprod.silverpalacegame.com/glb_release/Win64/Release/1.0.1.0/20261212-231229-972/files/zip_manifest_61_encrypt.json",
+            "compressed_size": "47794935863",
+            "decompressed_size": "47794935863",
+            "file_hash": "md5:b0b7a899ea3d508a587c33f5b178fb10",
+            "file_path": "",
+            "region_code": ""
+          }
+        ],
+        "diff": []
+      },
+      "audio": {
+        "full": [],
+        "diff": []
+      }
+    }
+  ],
+  "paths": {
+    "audio_pkg_res_dir": "",
+    "exe_filename": "SilverPalaceClient.exe",
+    "installation_dir": "",
+    "screenshot_dir": "",
+    "screenshot_dir_relative_to": "game_dir"
+  },
+  "assets": {
+    "game_icon": "https://silverpalace.elementagames.com/favicon.ico",
+    "game_background": "https://s.elementagames.com/uploads/file/20261212/6fae7887ce80e3f953580af4b50520c5.jpg",
+    "game_live_background": ""
+  },
+  "telemetry_hosts": [],
+  "extra": {
+    "fps_unlock_options": [],
+    "graphics_api_options": {
+      "default": "-dx12",
+      "options": [
+        {
+          "value": "-dx11",
+          "name": "DirectX 11"
+        },
+        {
+          "value": "-dx12",
+          "name": "DirectX 12"
+        }
+      ]
+    },
+    "switches": {
+      "fps_unlocker": false,
+      "jadeite": false,
+      "xxmi": false,
+      "graphics_api": true
+    },
+    "compat_overrides": {
+      "install_to_prefix": false,
+      "disable_protonfixes": true,
+      "protonfixes_id": "",
+      "protonfixes_store": "",
+      "stub_wintrust": false,
+      "block_first_req": false,
+      "proton_compat_config": [
+        "noxalia"
+      ],
+      "override_runner": {
+        "linux": {
+          "enabled": false,
+          "runner_version": ""
+        },
+        "macos": {
+          "enabled": false,
+          "runner_version": ""
+        }
+      },
+      "min_runner_versions": [],
+      "winetricks_verbs": []
+    },
+    "steam_import_config": {
+      "enabled": false,
+      "steam_appid_txt": "",
+      "steam_api_dll": ""
+    },
+    "preload": {}
+  }
+}
