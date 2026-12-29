@@ -22,7 +22,7 @@
       },
       "assets": {
         "game_icon": "https://aethergazer.com/favicon.ico",
-        "game_background": "https://webstatic.yongshigame.com/game-site/image/7f29c0f7-9eeb-48ad-8856-417a0e44045a.png",
+        "game_background": "https://webstatic.yongshigame.com/game-site/image/e316741a-9097-4d02-8547-029fee3c7c84.png",
         "game_live_background": ""
       },
       "game": {
@@ -248,7 +248,7 @@
   },
   "assets": {
     "game_icon": "https://aethergazer.com/favicon.ico",
-    "game_background": "https://webstatic.yongshigame.com/game-site/image/7f29c0f7-9eeb-48ad-8856-417a0e44045a.png",
+    "game_background": "https://webstatic.yongshigame.com/game-site/image/e316741a-9097-4d02-8547-029fee3c7c84.png",
     "game_live_background": ""
   },
   "telemetry_hosts": [
